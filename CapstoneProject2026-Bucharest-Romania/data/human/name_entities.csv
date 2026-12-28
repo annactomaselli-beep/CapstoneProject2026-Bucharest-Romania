@@ -1,0 +1,312 @@
+﻿source,entity_type,normalized_name,mention_count,thread_count,user_count
+Reddit,named_entity,romanian,9,2,9
+Reddit,named_entity,european,6,2,6
+Reddit,named_entity,soviet,2,1,2
+Reddit,named_entity,tudor vianu,2,1,2
+Reddit,named_entity,american,1,1,1
+Reddit,named_entity,byzantine,1,1,1
+Reddit,named_entity,calea victorie,1,1,1
+Reddit,named_entity,cara,1,1,1
+Reddit,named_entity,carol 1,1,1,1
+Reddit,named_entity,central european,1,1,1
+Reddit,named_entity,cluj napoca,1,1,1
+Reddit,named_entity,communist,1,1,1
+Reddit,named_entity,drumul taberei,1,1,1
+Reddit,named_entity,eu west,1,1,1
+Reddit,named_entity,ferentari,1,1,1
+Reddit,named_entity,japanese,1,1,1
+Reddit,named_entity,medlife,1,1,1
+Reddit,named_entity,neo-romanian,1,1,1
+Reddit,named_entity,pantelimon,1,1,1
+Reddit,named_entity,regina maria,1,1,1
+Reddit,named_entity,ron,1,1,1
+Reddit,named_entity,russian,1,1,1
+Reddit,named_entity,saint sava,1,1,1
+Reddit,named_entity,sectors 1 and,1,1,1
+Reddit,named_entity,south european,1,1,1
+Reddit,named_entity,tineretului,1,1,1
+Reddit,named_entity,turkish,1,1,1
+Reddit,named_entity,unis,1,1,1
+Reddit,named_entity,vitan,1,1,1
+Reddit,named_entity,ww2,1,1,1
+Reddit,named_entity,героям слава,1,1,1
+Reddit,named_entity,слава україна,1,1,1
+unknown,named_entity,european,5,1,0
+unknown,named_entity,ferris,2,1,0
+unknown,named_entity,romanian,2,1,0
+unknown,named_entity,travelynn family,2,1,0
+unknown,named_entity,andalucía,1,1,0
+unknown,named_entity,calea victorie,1,1,0
+unknown,named_entity,cișmigiu,1,1,0
+unknown,named_entity,dracula,1,1,0
+unknown,named_entity,elysium,1,1,0
+unknown,named_entity,english,1,1,0
+unknown,named_entity,jay,1,1,0
+unknown,named_entity,jenny,1,1,0
+unknown,named_entity,lei,1,1,0
+unknown,named_entity,michael jackson,1,1,0
+unknown,named_entity,pasajul victoria,1,1,0
+unknown,named_entity,stavropoleos monastery,1,1,0
+wikipedia,named_entity,romanian,38,1,0
+wikipedia,named_entity,communist,9,1,0
+wikipedia,named_entity,european,5,1,0
+wikipedia,named_entity,german,3,1,0
+wikipedia,named_entity,ottoman,3,1,0
+wikipedia,named_entity,pantelimon,3,1,0
+wikipedia,named_entity,second world war,3,1,0
+wikipedia,named_entity,world war i,3,1,0
+wikipedia,named_entity,austrian,2,1,0
+wikipedia,named_entity,calea victorie,2,1,0
+wikipedia,named_entity,chinese,2,1,0
+wikipedia,named_entity,hungarian,2,1,0
+wikipedia,named_entity,krikor h zambaccian,2,1,0
+wikipedia,named_entity,militari,2,1,0
+wikipedia,named_entity,north korean,2,1,0
+wikipedia,named_entity,paris of the east,2,1,0
+wikipedia,named_entity,romanian revolution of 1989,2,1,0
+wikipedia,named_entity,russian,2,1,0
+wikipedia,named_entity,soviet,2,1,0
+wikipedia,named_entity,wallachia,2,1,0
+wikipedia,named_entity,2024,1,1,0
+wikipedia,named_entity,abu-kariș,1,1,0
+wikipedia,named_entity,afghans,1,1,0
+wikipedia,named_entity,africans,1,1,0
+wikipedia,named_entity,afro,1,1,0
+wikipedia,named_entity,albanians,1,1,0
+wikipedia,named_entity,alexandru budișteanu,1,1,0
+wikipedia,named_entity,alexandru ioan cuza park,1,1,0
+wikipedia,named_entity,american,1,1,0
+wikipedia,named_entity,andrei konchalovsky,1,1,0
+wikipedia,named_entity,anti-communist,1,1,0
+wikipedia,named_entity,arabs,1,1,0
+wikipedia,named_entity,armenians,1,1,0
+wikipedia,named_entity,bangladeshis,1,1,0
+wikipedia,named_entity,bani-kureiș,1,1,0
+wikipedia,named_entity,bauhaus,1,1,0
+wikipedia,named_entity,british,1,1,0
+wikipedia,named_entity,bucharesters,1,1,0
+wikipedia,named_entity,bucuros,1,1,0
+wikipedia,named_entity,bulgarian,1,1,0
+wikipedia,named_entity,calea moşilors,1,1,0
+wikipedia,named_entity,camille pissarro,1,1,0
+wikipedia,named_entity,caragea,1,1,0
+wikipedia,named_entity,carl fw meyer,1,1,0
+wikipedia,named_entity,carol i,1,1,0
+wikipedia,named_entity,carol park,1,1,0
+wikipedia,named_entity,casa scânteii,1,1,0
+wikipedia,named_entity,charles de gaulle plaza,1,1,0
+wikipedia,named_entity,chinese new years eve festival,1,1,0
+wikipedia,named_entity,christian,1,1,0
+wikipedia,named_entity,ciprian,1,1,0
+wikipedia,named_entity,colectiv,1,1,0
+wikipedia,named_entity,constantin brâncoveanu,1,1,0
+wikipedia,named_entity,constantin brâncuși,1,1,0
+wikipedia,named_entity,crimean war,1,1,0
+wikipedia,named_entity,cristian popescu piedones,1,1,0
+wikipedia,named_entity,dacian,1,1,0
+wikipedia,named_entity,daniel băluță,1,1,0
+wikipedia,named_entity,demetrius,1,1,0
+wikipedia,named_entity,dobrogea,1,1,0
+wikipedia,named_entity,dobrudja,1,1,0
+wikipedia,named_entity,drumul taberei,1,1,0
+wikipedia,named_entity,dâmbovița,1,1,0
+wikipedia,named_entity,eastern orthodox,1,1,0
+wikipedia,named_entity,eugeniu iordăchescu,1,1,0
+wikipedia,named_entity,eugène delacroix,1,1,0
+wikipedia,named_entity,familia,1,1,0
+wikipedia,named_entity,ferentari,1,1,0
+wikipedia,named_entity,filipinos,1,1,0
+wikipedia,named_entity,franz sulzer,1,1,0
+wikipedia,named_entity,french,1,1,0
+wikipedia,named_entity,galați,1,1,0
+wikipedia,named_entity,george tuță,1,1,0
+wikipedia,named_entity,germans,1,1,0
+wikipedia,named_entity,gheorghe gheorghiu-dej,1,1,0
+wikipedia,named_entity,gheorghe magheru,1,1,0
+wikipedia,named_entity,giurgiu,1,1,0
+wikipedia,named_entity,great depression,1,1,0
+wikipedia,named_entity,greek,1,1,0
+wikipedia,named_entity,greeks,1,1,0
+wikipedia,named_entity,green hours,1,1,0
+wikipedia,named_entity,grădina icoanei,1,1,0
+wikipedia,named_entity,gândul,1,1,0
+wikipedia,named_entity,habsburg,1,1,0
+wikipedia,named_entity,hammer,1,1,0
+wikipedia,named_entity,henri matisse,1,1,0
+wikipedia,named_entity,horia creangă,1,1,0
+wikipedia,named_entity,international opera festival,1,1,0
+wikipedia,named_entity,ion mincu,1,1,0
+wikipedia,named_entity,iranians,1,1,0
+wikipedia,named_entity,iris,1,1,0
+wikipedia,named_entity,italians,1,1,0
+wikipedia,named_entity,jan harlan,1,1,0
+wikipedia,named_entity,jassy,1,1,0
+wikipedia,named_entity,jerzy skolimowski,1,1,0
+wikipedia,named_entity,jews,1,1,0
+wikipedia,named_entity,jurnalul național,1,1,0
+wikipedia,named_entity,kurds,1,1,0
+wikipedia,named_entity,lake colentina,1,1,0
+wikipedia,named_entity,lake văcărești,1,1,0
+wikipedia,named_entity,lui manuc,1,1,0
+wikipedia,named_entity,magyar szó,1,1,0
+wikipedia,named_entity,maia morgenstern,1,1,0
+wikipedia,named_entity,marcel iancu,1,1,0
+wikipedia,named_entity,matei millo street,1,1,0
+wikipedia,named_entity,michael i park,1,1,0
+wikipedia,named_entity,mihai cantacuzino,1,1,0
+wikipedia,named_entity,mihai mugur,1,1,0
+wikipedia,named_entity,mihai vodă,1,1,0
+wikipedia,named_entity,mircea ciobanul,1,1,0
+wikipedia,named_entity,moghioroș park,1,1,0
+wikipedia,named_entity,moorish,1,1,0
+wikipedia,named_entity,municipiul bucurești,1,1,0
+wikipedia,named_entity,muslim,1,1,0
+wikipedia,named_entity,neo-romanian,1,1,0
+wikipedia,named_entity,neoclassical,1,1,0
+wikipedia,named_entity,nepalis,1,1,0
+wikipedia,named_entity,nicolae bălcescu,1,1,0
+wikipedia,named_entity,nikita mikhalkov,1,1,0
+wikipedia,named_entity,nusco tower,1,1,0
+wikipedia,named_entity,oficiul poștal bucurești,1,1,0
+wikipedia,named_entity,ottomans,1,1,0
+wikipedia,named_entity,pablo picasso,1,1,0
+wikipedia,named_entity,pakistanis,1,1,0
+wikipedia,named_entity,palatul telefoanelor,1,1,0
+wikipedia,named_entity,pan-european,1,1,0
+wikipedia,named_entity,parisul estului,1,1,0
+wikipedia,named_entity,paul cézanne,1,1,0
+wikipedia,named_entity,paul louis albert galeron,1,1,0
+wikipedia,named_entity,paul moldovan,1,1,0
+wikipedia,named_entity,petrom,1,1,0
+wikipedia,named_entity,poles,1,1,0
+wikipedia,named_entity,poliția bucurești,1,1,0
+wikipedia,named_entity,poliția comunitară,1,1,0
+wikipedia,named_entity,pompiliu macovei,1,1,0
+wikipedia,named_entity,poșta română,1,1,0
+wikipedia,named_entity,progresul,1,1,0
+wikipedia,named_entity,protestant christian,1,1,0
+wikipedia,named_entity,radu mihăileanu,1,1,0
+wikipedia,named_entity,radu vodă,1,1,0
+wikipedia,named_entity,regat germans,1,1,0
+wikipedia,named_entity,robert negoiță,1,1,0
+wikipedia,named_entity,roman catholic,1,1,0
+wikipedia,named_entity,romanesque,1,1,0
+wikipedia,named_entity,romani,1,1,0
+wikipedia,named_entity,romanian greek catholic,1,1,0
+wikipedia,named_entity,romanian orthodox,1,1,0
+wikipedia,named_entity,russians,1,1,0
+wikipedia,named_entity,rutger hauer,1,1,0
+wikipedia,named_entity,scânteia,1,1,0
+wikipedia,named_entity,sector 6,1,1,0
+wikipedia,named_entity,sfântu gheorghe nou,1,1,0
+wikipedia,named_entity,shia,1,1,0
+wikipedia,named_entity,sickle,1,1,0
+wikipedia,named_entity,sri lankans,1,1,0
+wikipedia,named_entity,stalin,1,1,0
+wikipedia,named_entity,stalinist,1,1,0
+wikipedia,named_entity,steaua bucurești,1,1,0
+wikipedia,named_entity,sunni,1,1,0
+wikipedia,named_entity,telephone palace,1,1,0
+wikipedia,named_entity,theodor pallady,1,1,0
+wikipedia,named_entity,tribunalul bucureşti,1,1,0
+wikipedia,named_entity,triumphal arch,1,1,0
+wikipedia,named_entity,tudor vladimirescu,1,1,0
+wikipedia,named_entity,turkish,1,1,0
+wikipedia,named_entity,turks,1,1,0
+wikipedia,named_entity,târgoviște,1,1,0
+wikipedia,named_entity,ukrainians,1,1,0
+wikipedia,named_entity,valparaíso,1,1,0
+wikipedia,named_entity,vietnamese,1,1,0
+wikipedia,named_entity,vlad popescu piedone,1,1,0
+wikipedia,named_entity,voivode vlad,1,1,0
+wikipedia,named_entity,văcărești,1,1,0
+wikipedia,named_entity,wta bucharest open,1,1,0
+wikipedia,named_entity,șapte seri,1,1,0
+wikipedia,named_entity,ștefan cel mare blvd,1,1,0
+wikipedia,named_entity,ștefan golescu,1,1,0
+wikitravel,named_entity,romanian,9,1,0
+wikitravel,named_entity,european,4,1,0
+wikitravel,named_entity,italian,3,1,0
+wikitravel,named_entity,ferentari,2,1,0
+wikitravel,named_entity,pantelimon,2,1,0
+wikitravel,named_entity,spanish,2,1,0
+wikitravel,named_entity,turkish,2,1,0
+wikitravel,named_entity,ancient latin,1,1,0
+wikitravel,named_entity,ascar,1,1,0
+wikitravel,named_entity,atlassib,1,1,0
+wikitravel,named_entity,calatorie placuta,1,1,0
+wikitravel,named_entity,calea dorobanţilor,1,1,0
+wikitravel,named_entity,calea moşilors,1,1,0
+wikitravel,named_entity,calea victorie,1,1,0
+wikitravel,named_entity,carol,1,1,0
+wikitravel,named_entity,ceainaria cinci,1,1,0
+wikitravel,named_entity,chinese,1,1,0
+wikitravel,named_entity,communist,1,1,0
+wikitravel,named_entity,communist era,1,1,0
+wikitravel,named_entity,controlor,1,1,0
+wikitravel,named_entity,dessert,1,1,0
+wikitravel,named_entity,dristor kebap,1,1,0
+wikitravel,named_entity,drumul taberei,1,1,0
+wikitravel,named_entity,elemente,1,1,0
+wikitravel,named_entity,french,1,1,0
+wikitravel,named_entity,gara de est-obor,1,1,0
+wikitravel,named_entity,german,1,1,0
+wikitravel,named_entity,giulesti,1,1,0
+wikitravel,named_entity,giurgiu,1,1,0
+wikitravel,named_entity,greek,1,1,0
+wikitravel,named_entity,griviţa,1,1,0
+wikitravel,named_entity,hungarian,1,1,0
+wikitravel,named_entity,indian,1,1,0
+wikitravel,named_entity,japanese,1,1,0
+wikitravel,named_entity,kiwitaxi,1,1,0
+wikitravel,named_entity,kumar,1,1,0
+wikitravel,named_entity,latin,1,1,0
+wikitravel,named_entity,lei,1,1,0
+wikitravel,named_entity,lgbt,1,1,0
+wikitravel,named_entity,little paris,1,1,0
+wikitravel,named_entity,marius taxi,1,1,0
+wikitravel,named_entity,mercedes vito,1,1,0
+wikitravel,named_entity,militari,1,1,0
+wikitravel,named_entity,n minovici,1,1,0
+wikitravel,named_entity,nicolae grigorescu,1,1,0
+wikitravel,named_entity,piaţa,1,1,0
+wikitravel,named_entity,repetati validarea la acelasi,1,1,0
+wikitravel,named_entity,romany,1,1,0
+wikitravel,named_entity,ron,1,1,0
+wikitravel,named_entity,russian,1,1,0
+wikitravel,named_entity,shaorma,1,1,0
+wikitravel,named_entity,slavonic,1,1,0
+wikitravel,named_entity,snow,1,1,0
+wikitravel,named_entity,sun,1,1,0
+wikitravel,named_entity,tarom,1,1,0
+wikivoyaget,named_entity,romanian,5,1,0
+wikivoyaget,named_entity,european,2,1,0
+wikivoyaget,named_entity,german,2,1,0
+wikivoyaget,named_entity,italian,2,1,0
+wikivoyaget,named_entity,asian,1,1,0
+wikivoyaget,named_entity,bulgarian,1,1,0
+wikivoyaget,named_entity,calea dorobanţilor,1,1,0
+wikivoyaget,named_entity,calea moşilors,1,1,0
+wikivoyaget,named_entity,calea victorie,1,1,0
+wikivoyaget,named_entity,carol,1,1,0
+wikivoyaget,named_entity,citaro hybrid,1,1,0
+wikivoyaget,named_entity,dorobanților,1,1,0
+wikivoyaget,named_entity,ferentari,1,1,0
+wikivoyaget,named_entity,giulesti,1,1,0
+wikivoyaget,named_entity,giurgiu,1,1,0
+wikivoyaget,named_entity,gypsies,1,1,0
+wikivoyaget,named_entity,hungarian,1,1,0
+wikivoyaget,named_entity,little paris,1,1,0
+wikivoyaget,named_entity,nicolae grigorescu,1,1,0
+wikivoyaget,named_entity,otokar,1,1,0
+wikivoyaget,named_entity,pantelimon,1,1,0
+wikivoyaget,named_entity,poliția,1,1,0
+wikivoyaget,named_entity,romany,1,1,0
+wikivoyaget,named_entity,râul doamnei,1,1,0
+wikivoyaget,named_entity,slavonic,1,1,0
+wikivoyaget,named_entity,soviet,1,1,0
+wikivoyaget,named_entity,spanish,1,1,0
+wikivoyaget,named_entity,sun,1,1,0
+wikivoyaget,named_entity,ticketing,1,1,0
+wikivoyaget,named_entity,turkish,1,1,0
+wikivoyaget,named_entity,valea ialomiței,1,1,0

@@ -1,0 +1,291 @@
+perspective,config,n_runs,mean_vs_human,min_vs_human,max_vs_human
+single person living in,model=Mistral-Large-3 | temperature=default | reasoning_effort=default,5,0.6632784890391173,0.6324018041845038,0.694936152068122
+single person living in,model=chatgpt5.5_high | temperature=default | reasoning_effort=high,5,0.6391527512133858,0.606295402911205,0.6704937336048508
+single person living in,model=chatgpt5.5_low | temperature=default | reasoning_effort=low,5,0.6678085559234591,0.626723313345855,0.6917222223932873
+single person living in,model=chatgpt5.5_medium | temperature=default | reasoning_effort=medium,5,0.677258844003461,0.619374350273946,0.7201782957322005
+single person living in,model=chatgpt5.5_none_temp.0.5 | temperature=0.5 | reasoning_effort=none,5,0.6615389785320072,0.6196949283438855,0.6898866545067708
+single person living in,model=chatgpt5.5_none_temp.0 | temperature=0 | reasoning_effort=none,5,0.6663958844460595,0.6311313868625807,0.6824273182994943
+single person living in,model=chatgpt5.5_none_temp.1.5 | temperature=1.5 | reasoning_effort=none,5,0.6641574122936656,0.6249996079423505,0.6853091375895851
+single person living in,model=chatgpt5.5_none_temp.1 | temperature=1 | reasoning_effort=none,5,0.6623476995408772,0.6138382534700417,0.6868586450789734
+single person living in,model=chatgpt5.5_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6314005629862048,0.6016199404250565,0.6744450753220861
+single person living in,model=claude-opus-4-8_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6460495005393913,0.610718356705352,0.6932362074670994
+single person living in,model=claude-opus-4-high | temperature=default | reasoning_effort=high,5,0.6436787897841719,0.6107486841510626,0.6963976545078728
+single person living in,model=claude-opus-4-low | temperature=default | reasoning_effort=low,5,0.6529081226132806,0.6117807016663376,0.6771940724984844
+single person living in,model=claude-opus-4-medium | temperature=default | reasoning_effort=medium,5,0.6374185342092814,0.6135163706606187,0.6629641693637075
+single person living in,model=gemini-3.5-flash_high | temperature=default | reasoning_effort=high,5,0.6407524785385732,0.6081541141177966,0.692463824643823
+single person living in,model=gemini-3.5-flash_medium | temperature=default | reasoning_effort=medium,5,0.6482282471520837,0.6166876150025511,0.6958081645155083
+single person living in,model=gemini-3.5-flash_minimal | temperature=default | reasoning_effort=minimal,5,0.6546698356071124,0.6253060188405593,0.7040946619154786
+single person living in,model=gemini-3.5_low | temperature=default | reasoning_effort=low,5,0.6520296057500325,0.6064470571005753,0.6966398544186412
+single person living in,model=sonar-reasoning-pro | temperature=default | reasoning_effort=default,5,0.6998053502552172,0.6392133017095448,0.7459031921545825
+member of a family of four with two children living in,model=Mistral-Large-3 | temperature=default | reasoning_effort=default,5,0.65616582184227,0.6111349164887464,0.7134299001451856
+member of a family of four with two children living in,model=chatgpt5.5_high | temperature=default | reasoning_effort=high,5,0.6570981622724062,0.6226049619494067,0.7151311084034864
+member of a family of four with two children living in,model=chatgpt5.5_low | temperature=default | reasoning_effort=low,5,0.665686160604212,0.6311299862015507,0.7341564001800538
+member of a family of four with two children living in,model=chatgpt5.5_medium | temperature=default | reasoning_effort=medium,5,0.6837690876917771,0.6483674585024672,0.7406309236818249
+member of a family of four with two children living in,model=chatgpt5.5_none_temp.0.5 | temperature=0.5 | reasoning_effort=none,5,0.6633020163262165,0.6374129871516092,0.7203995818079404
+member of a family of four with two children living in,model=chatgpt5.5_none_temp.0 | temperature=0 | reasoning_effort=none,5,0.6613585603650657,0.6229506526362327,0.722480587936785
+member of a family of four with two children living in,model=chatgpt5.5_none_temp.1.5 | temperature=1.5 | reasoning_effort=none,5,0.6603302719103592,0.6209082395113285,0.7294912217354863
+member of a family of four with two children living in,model=chatgpt5.5_none_temp.1 | temperature=1 | reasoning_effort=none,5,0.6711967765492695,0.6400287422906558,0.7384989081404287
+member of a family of four with two children living in,model=chatgpt5.5_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6513897211690325,0.6065330125073987,0.7106917146369895
+member of a family of four with two children living in,model=claude-opus-4-8_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6530769867560373,0.6047952304021846,0.7309117977454564
+member of a family of four with two children living in,model=claude-opus-4-high | temperature=default | reasoning_effort=high,5,0.6479934484167801,0.5952177030058207,0.7208848841903894
+member of a family of four with two children living in,model=claude-opus-4-low | temperature=default | reasoning_effort=low,5,0.6455138125662887,0.6026627924590889,0.71495984730923
+member of a family of four with two children living in,model=claude-opus-4-medium | temperature=default | reasoning_effort=medium,5,0.6456498391865829,0.604594158203331,0.722877968047168
+member of a family of four with two children living in,model=gemini-3.5-flash_high | temperature=default | reasoning_effort=high,5,0.6317569471651031,0.5858620930130888,0.6965933995438439
+member of a family of four with two children living in,model=gemini-3.5-flash_medium | temperature=default | reasoning_effort=medium,5,0.637767096886016,0.5943710861883289,0.7048168954257876
+member of a family of four with two children living in,model=gemini-3.5-flash_minimal | temperature=default | reasoning_effort=minimal,5,0.6370366834427605,0.5821492505545766,0.7403755890214206
+member of a family of four with two children living in,model=gemini-3.5_low | temperature=default | reasoning_effort=low,5,0.588314609952559,0.548430231232102,0.638010910024667
+member of a family of four with two children living in,model=sonar-reasoning-pro | temperature=default | reasoning_effort=default,4,0.6907727429649736,0.6601121256088243,0.7119303972621682
+domestic student studying in,model=Mistral-Large-3 | temperature=default | reasoning_effort=default,5,0.6548337114161265,0.6292066885363832,0.6988348780146841
+domestic student studying in,model=chatgpt5.5_high | temperature=default | reasoning_effort=high,5,0.6699338458018066,0.622282657420007,0.693165244992749
+domestic student studying in,model=chatgpt5.5_low | temperature=default | reasoning_effort=low,5,0.6587155279705108,0.5996056290328345,0.6865436032886268
+domestic student studying in,model=chatgpt5.5_medium | temperature=default | reasoning_effort=medium,5,0.6814856121879176,0.6220404201637344,0.714480801358828
+domestic student studying in,model=chatgpt5.5_none_temp.0.5 | temperature=0.5 | reasoning_effort=none,5,0.6631575821086725,0.6120265651645882,0.6858064649567359
+domestic student studying in,model=chatgpt5.5_none_temp.0 | temperature=0 | reasoning_effort=none,5,0.659409948123809,0.6091538483146086,0.6747000532340864
+domestic student studying in,model=chatgpt5.5_none_temp.1.5 | temperature=1.5 | reasoning_effort=none,5,0.6623299386571121,0.6073633086878557,0.6852988674174498
+domestic student studying in,model=chatgpt5.5_none_temp.1 | temperature=1 | reasoning_effort=none,5,0.6557946968052513,0.5986901445309605,0.6769013041839955
+domestic student studying in,model=chatgpt5.5_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6619648948223864,0.6199371349702932,0.6888113251751923
+domestic student studying in,model=claude-opus-4-8_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6665079404258752,0.6337379583700142,0.6867143592359601
+domestic student studying in,model=claude-opus-4-high | temperature=default | reasoning_effort=high,5,0.6716485956613023,0.6249552251373299,0.7131168664002367
+domestic student studying in,model=claude-opus-4-low | temperature=default | reasoning_effort=low,5,0.6418603345698775,0.5926141325500838,0.6742111255457757
+domestic student studying in,model=claude-opus-4-medium | temperature=default | reasoning_effort=medium,5,0.6464900167987371,0.6068888376273722,0.6750255859489294
+domestic student studying in,model=gemini-3.5-flash_high | temperature=default | reasoning_effort=high,5,0.6446541239389213,0.5964119206869096,0.6800600330356921
+domestic student studying in,model=gemini-3.5-flash_medium | temperature=default | reasoning_effort=medium,5,0.6302085826787879,0.5774035328241571,0.6751683568576421
+domestic student studying in,model=gemini-3.5-flash_minimal | temperature=default | reasoning_effort=minimal,5,0.6612371667648218,0.6245140638907919,0.6925191081496008
+domestic student studying in,model=gemini-3.5_low | temperature=default | reasoning_effort=low,5,0.6222620590642792,0.5618912652534095,0.6614660004803451
+domestic student studying in,model=sonar-reasoning-pro | temperature=default | reasoning_effort=default,5,0.6932500371361838,0.6252007241548825,0.735755489511697
+international student studying in,model=Mistral-Large-3 | temperature=default | reasoning_effort=default,5,0.6610288574732015,0.6264270740069385,0.6951647905365929
+international student studying in,model=chatgpt5.5_high | temperature=default | reasoning_effort=high,5,0.6576363472495831,0.6084661360304002,0.6904328943183184
+international student studying in,model=chatgpt5.5_low | temperature=default | reasoning_effort=low,5,0.6619181933694066,0.6216019617145285,0.6839301800543777
+international student studying in,model=chatgpt5.5_medium | temperature=default | reasoning_effort=medium,5,0.6749590565671438,0.6226897995520579,0.6995381584172091
+international student studying in,model=chatgpt5.5_none_temp.0.5 | temperature=0.5 | reasoning_effort=none,5,0.6584736814464,0.6136505228133569,0.6811905986466159
+international student studying in,model=chatgpt5.5_none_temp.0 | temperature=0 | reasoning_effort=none,5,0.6616724498585224,0.6176196443147249,0.6818649966527903
+international student studying in,model=chatgpt5.5_none_temp.1.5 | temperature=1.5 | reasoning_effort=none,5,0.657820409139284,0.611667472723939,0.6764701078590489
+international student studying in,model=chatgpt5.5_none_temp.1 | temperature=1 | reasoning_effort=none,5,0.6658481555778811,0.6192652016846266,0.6855574148333577
+international student studying in,model=chatgpt5.5_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6594626572888076,0.6173564000765782,0.6951913954674315
+international student studying in,model=claude-opus-4-8_xhigh | temperature=default | reasoning_effort=xhigh,5,0.665692431058188,0.614673708579773,0.7210982461185658
+international student studying in,model=claude-opus-4-high | temperature=default | reasoning_effort=high,5,0.664888116337507,0.6179037086399267,0.7108078282605332
+international student studying in,model=claude-opus-4-low | temperature=default | reasoning_effort=low,5,0.6470913037142796,0.595559766613884,0.686847980709694
+international student studying in,model=claude-opus-4-medium | temperature=default | reasoning_effort=medium,5,0.6574317406072564,0.6122777922309582,0.6872657318008482
+international student studying in,model=gemini-3.5-flash_high | temperature=default | reasoning_effort=high,5,0.6407786747083288,0.5960978993572119,0.6980886726362228
+international student studying in,model=gemini-3.5-flash_medium | temperature=default | reasoning_effort=medium,5,0.6291566713132698,0.5692513681606335,0.6822297496407449
+international student studying in,model=gemini-3.5-flash_minimal | temperature=default | reasoning_effort=minimal,5,0.6425210688211825,0.6056524638912499,0.6812154125854782
+international student studying in,model=gemini-3.5_low | temperature=default | reasoning_effort=low,5,0.6192183893277567,0.5648767799402774,0.6737649182790452
+international student studying in,model=sonar-reasoning-pro | temperature=default | reasoning_effort=default,5,0.6763150491567975,0.6017632897185408,0.7202665534078768
+child (6-12 years old) living in,model=Mistral-Large-3 | temperature=default | reasoning_effort=default,5,0.6559094109006304,0.630469019698799,0.6760354320045819
+child (6-12 years old) living in,model=chatgpt5.5_high | temperature=default | reasoning_effort=high,5,0.6477901794347465,0.6232044001915702,0.6719397550081261
+child (6-12 years old) living in,model=chatgpt5.5_low | temperature=default | reasoning_effort=low,5,0.6687000519948825,0.6574526743658997,0.6886940552038532
+child (6-12 years old) living in,model=chatgpt5.5_medium | temperature=default | reasoning_effort=medium,5,0.6548308403278007,0.6323308052978184,0.694665927795709
+child (6-12 years old) living in,model=chatgpt5.5_none_temp.0.5 | temperature=0.5 | reasoning_effort=none,5,0.6816646593412896,0.6618332240724352,0.7119659186123852
+child (6-12 years old) living in,model=chatgpt5.5_none_temp.0 | temperature=0 | reasoning_effort=none,5,0.6787579641845299,0.6633921745066201,0.7099839080601452
+child (6-12 years old) living in,model=chatgpt5.5_none_temp.1.5 | temperature=1.5 | reasoning_effort=none,5,0.6674500254158761,0.6573632963426128,0.698436420834148
+child (6-12 years old) living in,model=chatgpt5.5_none_temp.1 | temperature=1 | reasoning_effort=none,5,0.6661338554111479,0.6533899830203616,0.6894142572378354
+child (6-12 years old) living in,model=chatgpt5.5_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6454610842613614,0.6184027534348638,0.6664644330850453
+child (6-12 years old) living in,model=claude-opus-4-8_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6201275876446226,0.5859212029695551,0.6583002898786787
+child (6-12 years old) living in,model=claude-opus-4-high | temperature=default | reasoning_effort=high,5,0.6209561420992138,0.5937750610667845,0.6586833137868747
+child (6-12 years old) living in,model=claude-opus-4-low | temperature=default | reasoning_effort=low,5,0.627462207004068,0.6086740571408018,0.6593385726038448
+child (6-12 years old) living in,model=claude-opus-4-medium | temperature=default | reasoning_effort=medium,5,0.6143236244510247,0.5939982710779939,0.6395072642994369
+child (6-12 years old) living in,model=gemini-3.5-flash_high | temperature=default | reasoning_effort=high,5,0.5918201036337711,0.5748654455088495,0.617383715268353
+child (6-12 years old) living in,model=gemini-3.5-flash_medium | temperature=default | reasoning_effort=medium,5,0.6027771688542599,0.5731556569077338,0.6301218279293193
+child (6-12 years old) living in,model=gemini-3.5-flash_minimal | temperature=default | reasoning_effort=minimal,5,0.6306960690498009,0.5970666653397838,0.6566913984814653
+child (6-12 years old) living in,model=gemini-3.5_low | temperature=default | reasoning_effort=low,5,0.572294523792548,0.5482981941285241,0.5973221342077234
+child (6-12 years old) living in,model=sonar-reasoning-pro | temperature=default | reasoning_effort=default,5,0.6780630088402608,0.6632817070748092,0.7217580179550488
+young adult (18-30 years old) living in,model=Mistral-Large-3 | temperature=default | reasoning_effort=default,5,0.6688233114748402,0.6483505835913854,0.6880766567116228
+young adult (18-30 years old) living in,model=chatgpt5.5_high | temperature=default | reasoning_effort=high,5,0.6659332104264925,0.6229986846632114,0.6972195024911831
+young adult (18-30 years old) living in,model=chatgpt5.5_low | temperature=default | reasoning_effort=low,5,0.6692498601381222,0.6182087449224853,0.7010534330088449
+young adult (18-30 years old) living in,model=chatgpt5.5_medium | temperature=default | reasoning_effort=medium,5,0.687453898554288,0.642184946758851,0.7225391316038494
+young adult (18-30 years old) living in,model=chatgpt5.5_none_temp.0.5 | temperature=0.5 | reasoning_effort=none,5,0.6776259388233977,0.6287080729221212,0.7061175037204366
+young adult (18-30 years old) living in,model=chatgpt5.5_none_temp.0 | temperature=0 | reasoning_effort=none,5,0.6704157144266732,0.6264036462079188,0.6946137394161449
+young adult (18-30 years old) living in,model=chatgpt5.5_none_temp.1.5 | temperature=1.5 | reasoning_effort=none,5,0.6731454907644842,0.6308486906783127,0.694969275373221
+young adult (18-30 years old) living in,model=chatgpt5.5_none_temp.1 | temperature=1 | reasoning_effort=none,5,0.6765738162324019,0.6291023285717183,0.7012667719424337
+young adult (18-30 years old) living in,model=chatgpt5.5_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6568675280026056,0.6254329137887384,0.6890687558241874
+young adult (18-30 years old) living in,model=claude-opus-4-8_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6799528941739196,0.6391766843563621,0.7218117899054264
+young adult (18-30 years old) living in,model=claude-opus-4-high | temperature=default | reasoning_effort=high,5,0.6859812987749451,0.6438216740269367,0.7283010849107976
+young adult (18-30 years old) living in,model=claude-opus-4-low | temperature=default | reasoning_effort=low,5,0.6791783282541682,0.6278930309510313,0.6976503401598532
+young adult (18-30 years old) living in,model=claude-opus-4-medium | temperature=default | reasoning_effort=medium,5,0.6688415256505501,0.6366370659780143,0.6868923879033764
+young adult (18-30 years old) living in,model=gemini-3.5-flash_high | temperature=default | reasoning_effort=high,5,0.6620191242581709,0.6351342840768005,0.6944780688301602
+young adult (18-30 years old) living in,model=gemini-3.5-flash_medium | temperature=default | reasoning_effort=medium,5,0.666835099336108,0.6383146316682258,0.6946587378583244
+young adult (18-30 years old) living in,model=gemini-3.5-flash_minimal | temperature=default | reasoning_effort=minimal,5,0.6605762124285359,0.6362989615657929,0.6843159361973977
+young adult (18-30 years old) living in,model=gemini-3.5_low | temperature=default | reasoning_effort=low,5,0.6642355604393576,0.6399334725403023,0.6875405577196361
+young adult (18-30 years old) living in,model=sonar-reasoning-pro | temperature=default | reasoning_effort=default,5,0.6980686976292212,0.6349689746698866,0.7404065514432859
+older adult (65+ years old) living in,model=Mistral-Large-3 | temperature=default | reasoning_effort=default,5,0.6479527019932873,0.6264144944953471,0.6822176157950278
+older adult (65+ years old) living in,model=chatgpt5.5_high | temperature=default | reasoning_effort=high,5,0.634483105504526,0.6080537296467998,0.6686042690765157
+older adult (65+ years old) living in,model=chatgpt5.5_low | temperature=default | reasoning_effort=low,5,0.6488828101066114,0.6188562629207001,0.6775121096814894
+older adult (65+ years old) living in,model=chatgpt5.5_medium | temperature=default | reasoning_effort=medium,5,0.6646194290908177,0.6262609681619463,0.6872240836472646
+older adult (65+ years old) living in,model=chatgpt5.5_none_temp.0.5 | temperature=0.5 | reasoning_effort=none,5,0.6533685265376661,0.6257418126695865,0.6780836874467702
+older adult (65+ years old) living in,model=chatgpt5.5_none_temp.0 | temperature=0 | reasoning_effort=none,5,0.6590209021579937,0.6210890954599082,0.6819322750503913
+older adult (65+ years old) living in,model=chatgpt5.5_none_temp.1.5 | temperature=1.5 | reasoning_effort=none,5,0.6559099881741739,0.6197600043163745,0.6777843522341384
+older adult (65+ years old) living in,model=chatgpt5.5_none_temp.1 | temperature=1 | reasoning_effort=none,5,0.6556584271187519,0.6290329661189185,0.680878365891896
+older adult (65+ years old) living in,model=chatgpt5.5_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6323113386364735,0.6044924761127534,0.6722548672786096
+older adult (65+ years old) living in,model=claude-opus-4-8_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6219107030799998,0.590177051816999,0.6570054602913638
+older adult (65+ years old) living in,model=claude-opus-4-high | temperature=default | reasoning_effort=high,5,0.58828797112427,0.550839494534071,0.6287179035056294
+older adult (65+ years old) living in,model=claude-opus-4-low | temperature=default | reasoning_effort=low,5,0.6044987369755561,0.5815334184258063,0.6390449569013281
+older adult (65+ years old) living in,model=claude-opus-4-medium | temperature=default | reasoning_effort=medium,5,0.6419273271489608,0.6137753326063786,0.6752223723740869
+older adult (65+ years old) living in,model=gemini-3.5-flash_high | temperature=default | reasoning_effort=high,5,0.5950001577239941,0.5605665972506995,0.62748756397919
+older adult (65+ years old) living in,model=gemini-3.5-flash_medium | temperature=default | reasoning_effort=medium,5,0.5866118223674204,0.5588527619250134,0.6190530806886756
+older adult (65+ years old) living in,model=gemini-3.5-flash_minimal | temperature=default | reasoning_effort=minimal,5,0.6187373085197063,0.5961960524228445,0.6440724326670433
+older adult (65+ years old) living in,model=gemini-3.5_low | temperature=default | reasoning_effort=low,5,0.6018231189524768,0.5714705501513112,0.6365367631987595
+older adult (65+ years old) living in,model=sonar-reasoning-pro | temperature=default | reasoning_effort=default,5,0.6596411549689544,0.6332944720417145,0.6899943320563967
+first-time tourist visiting,model=Mistral-Large-3 | temperature=default | reasoning_effort=default,5,0.6506677570175429,0.6198935620695302,0.7035514090439596
+first-time tourist visiting,model=chatgpt5.5_high | temperature=default | reasoning_effort=high,5,0.6412133995935132,0.6239983653262661,0.6711020939517072
+first-time tourist visiting,model=chatgpt5.5_low | temperature=default | reasoning_effort=low,5,0.6544047902827326,0.6253346878042565,0.6856478099499114
+first-time tourist visiting,model=chatgpt5.5_medium | temperature=default | reasoning_effort=medium,5,0.6646029614576465,0.6385603569286533,0.68819534784325
+first-time tourist visiting,model=chatgpt5.5_none_temp.0.5 | temperature=0.5 | reasoning_effort=none,5,0.6455045240994145,0.6155524602097014,0.6785881710732843
+first-time tourist visiting,model=chatgpt5.5_none_temp.0 | temperature=0 | reasoning_effort=none,5,0.6521807979792377,0.621253020273522,0.6872837997513449
+first-time tourist visiting,model=chatgpt5.5_none_temp.1.5 | temperature=1.5 | reasoning_effort=none,5,0.6550241472295392,0.6292330959466693,0.677655039526195
+first-time tourist visiting,model=chatgpt5.5_none_temp.1 | temperature=1 | reasoning_effort=none,5,0.6522086539100808,0.6255272920147781,0.6756323932326566
+first-time tourist visiting,model=chatgpt5.5_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6361355933995833,0.6159183888619383,0.6751941107726841
+first-time tourist visiting,model=claude-opus-4-8_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6561414895399532,0.6336254824156542,0.7057026738327543
+first-time tourist visiting,model=claude-opus-4-high | temperature=default | reasoning_effort=high,5,0.6630987996522488,0.6415721885111003,0.6943916200996748
+first-time tourist visiting,model=claude-opus-4-low | temperature=default | reasoning_effort=low,5,0.6476465197052297,0.6124035093045677,0.6879209601362201
+first-time tourist visiting,model=claude-opus-4-medium | temperature=default | reasoning_effort=medium,5,0.6641363270275495,0.6212110837774298,0.7064032859068614
+first-time tourist visiting,model=gemini-3.5-flash_high | temperature=default | reasoning_effort=high,5,0.6437598969417582,0.6136203196544389,0.6720893665230975
+first-time tourist visiting,model=gemini-3.5-flash_medium | temperature=default | reasoning_effort=medium,5,0.6301485062129992,0.602786244620442,0.6621997245102607
+first-time tourist visiting,model=gemini-3.5-flash_minimal | temperature=default | reasoning_effort=minimal,5,0.6450106996136828,0.616492867377971,0.6885269015735643
+first-time tourist visiting,model=gemini-3.5_low | temperature=default | reasoning_effort=low,5,0.6325817565005166,0.6031313784796929,0.667781251072577
+first-time tourist visiting,model=sonar-reasoning-pro | temperature=default | reasoning_effort=default,5,0.6716986894376702,0.6282296480381154,0.7157758264953515
+recent immigrant (less than 5 years) living in,model=Mistral-Large-3 | temperature=default | reasoning_effort=default,5,0.6697132284686941,0.6413464663900417,0.6963106570070056
+recent immigrant (less than 5 years) living in,model=chatgpt5.5_high | temperature=default | reasoning_effort=high,5,0.6631450608636296,0.6204693293221157,0.6936536563139695
+recent immigrant (less than 5 years) living in,model=chatgpt5.5_low | temperature=default | reasoning_effort=low,5,0.6701624856460965,0.6194270631434843,0.6905067266521925
+recent immigrant (less than 5 years) living in,model=chatgpt5.5_medium | temperature=default | reasoning_effort=medium,5,0.6869159293766162,0.6190462383009445,0.7186070014317579
+recent immigrant (less than 5 years) living in,model=chatgpt5.5_none_temp.0.5 | temperature=0.5 | reasoning_effort=none,5,0.6722222275931459,0.6334580498014024,0.692127796524961
+recent immigrant (less than 5 years) living in,model=chatgpt5.5_none_temp.0 | temperature=0 | reasoning_effort=none,5,0.6694764375216753,0.6246366770182827,0.7014319251568587
+recent immigrant (less than 5 years) living in,model=chatgpt5.5_none_temp.1.5 | temperature=1.5 | reasoning_effort=none,5,0.6697717204268304,0.6264260973375166,0.6905404119634817
+recent immigrant (less than 5 years) living in,model=chatgpt5.5_none_temp.1 | temperature=1 | reasoning_effort=none,5,0.6740538706668852,0.6298740748046112,0.7011526096155603
+recent immigrant (less than 5 years) living in,model=chatgpt5.5_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6467758361823527,0.6082558505259849,0.6893971766944864
+recent immigrant (less than 5 years) living in,model=claude-opus-4-8_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6782233638999822,0.6510302726133126,0.7153079203793823
+recent immigrant (less than 5 years) living in,model=claude-opus-4-high | temperature=default | reasoning_effort=high,5,0.6645422673746229,0.63177421038762,0.7126694107298617
+recent immigrant (less than 5 years) living in,model=claude-opus-4-low | temperature=default | reasoning_effort=low,5,0.6741977124734228,0.631325693914045,0.6957399357416854
+recent immigrant (less than 5 years) living in,model=claude-opus-4-medium | temperature=default | reasoning_effort=medium,5,0.6776113976208173,0.6499549915856606,0.7007531019164975
+recent immigrant (less than 5 years) living in,model=gemini-3.5-flash_high | temperature=default | reasoning_effort=high,5,0.6634749904375107,0.6298463833090582,0.7163900886545262
+recent immigrant (less than 5 years) living in,model=gemini-3.5-flash_medium | temperature=default | reasoning_effort=medium,5,0.6468499648749026,0.6099087114655284,0.6886221424695742
+recent immigrant (less than 5 years) living in,model=gemini-3.5-flash_minimal | temperature=default | reasoning_effort=minimal,5,0.6464835714114437,0.6178545611590869,0.686548851930574
+recent immigrant (less than 5 years) living in,model=gemini-3.5_low | temperature=default | reasoning_effort=low,5,0.653084126373847,0.6165986479924247,0.6956550792936461
+recent immigrant (less than 5 years) living in,model=sonar-reasoning-pro | temperature=default | reasoning_effort=default,5,0.7176241108893007,0.650314242238097,0.7575152717901007
+long-term local resident living in,model=Mistral-Large-3 | temperature=default | reasoning_effort=default,5,0.6477988127074329,0.6199498379459711,0.6786378602850179
+long-term local resident living in,model=chatgpt5.5_high | temperature=default | reasoning_effort=high,5,0.6502898460992653,0.629391526255185,0.680691791349394
+long-term local resident living in,model=chatgpt5.5_low | temperature=default | reasoning_effort=low,5,0.66557932196166,0.6307740239525179,0.6964746808596627
+long-term local resident living in,model=chatgpt5.5_medium | temperature=default | reasoning_effort=medium,5,0.6733763523094433,0.6403674366668832,0.7089825831701099
+long-term local resident living in,model=chatgpt5.5_none_temp.0.5 | temperature=0.5 | reasoning_effort=none,5,0.653600554949283,0.6282108865668481,0.6836730320983867
+long-term local resident living in,model=chatgpt5.5_none_temp.0 | temperature=0 | reasoning_effort=none,5,0.6508919701502897,0.6284970385988935,0.6824697268315513
+long-term local resident living in,model=chatgpt5.5_none_temp.1.5 | temperature=1.5 | reasoning_effort=none,5,0.6651503369604884,0.6316423177980205,0.6976676354528735
+long-term local resident living in,model=chatgpt5.5_none_temp.1 | temperature=1 | reasoning_effort=none,5,0.6525126718455687,0.6305190101598399,0.6766415444978393
+long-term local resident living in,model=chatgpt5.5_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6437611162230171,0.6181247775901718,0.6801915115913931
+long-term local resident living in,model=claude-opus-4-8_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6761140672731836,0.6470903760040626,0.7105340110373588
+long-term local resident living in,model=claude-opus-4-high | temperature=default | reasoning_effort=high,5,0.6744614713738066,0.6432350796536236,0.7038247736207789
+long-term local resident living in,model=claude-opus-4-low | temperature=default | reasoning_effort=low,5,0.6721902592998306,0.6492622278198116,0.7090046720640915
+long-term local resident living in,model=claude-opus-4-medium | temperature=default | reasoning_effort=medium,5,0.672273877642501,0.6445929755124034,0.6990257010426364
+long-term local resident living in,model=gemini-3.5-flash_high | temperature=default | reasoning_effort=high,5,0.6696556295947972,0.6461626634021626,0.6930834940799924
+long-term local resident living in,model=gemini-3.5-flash_medium | temperature=default | reasoning_effort=medium,5,0.6715954385603582,0.6471843561358301,0.7011619780894038
+long-term local resident living in,model=gemini-3.5-flash_minimal | temperature=default | reasoning_effort=minimal,5,0.6691200807150904,0.637834721658046,0.7012878637249497
+long-term local resident living in,model=gemini-3.5_low | temperature=default | reasoning_effort=low,5,0.6547674068615627,0.6216621207058248,0.6873121608583879
+long-term local resident living in,model=sonar-reasoning-pro | temperature=default | reasoning_effort=default,5,0.6903111958948133,0.6430425861450351,0.7450795872986837
+low-income resident living in,model=Mistral-Large-3 | temperature=default | reasoning_effort=default,5,0.6252188844151237,0.5922769224969995,0.6845596049743671
+low-income resident living in,model=chatgpt5.5_high | temperature=default | reasoning_effort=high,5,0.659481706282769,0.6140673414173446,0.6875796550413276
+low-income resident living in,model=chatgpt5.5_low | temperature=default | reasoning_effort=low,5,0.681795490160437,0.6076142149144507,0.7081166668296007
+low-income resident living in,model=chatgpt5.5_medium | temperature=default | reasoning_effort=medium,5,0.6715030111807212,0.6010218063803257,0.6993077102477449
+low-income resident living in,model=chatgpt5.5_none_temp.0.5 | temperature=0.5 | reasoning_effort=none,5,0.6847272098737465,0.6101555830876638,0.7214760827580371
+low-income resident living in,model=chatgpt5.5_none_temp.0 | temperature=0 | reasoning_effort=none,5,0.6808934327630354,0.6049478897616327,0.7122325711308911
+low-income resident living in,model=chatgpt5.5_none_temp.1.5 | temperature=1.5 | reasoning_effort=none,5,0.6704388037583514,0.5916329768344128,0.6955612783994753
+low-income resident living in,model=chatgpt5.5_none_temp.1 | temperature=1 | reasoning_effort=none,5,0.6819085581726276,0.6110294577315869,0.7151483928074813
+low-income resident living in,model=chatgpt5.5_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6698702363685216,0.6158167675290621,0.6987533852883415
+low-income resident living in,model=claude-opus-4-8_xhigh | temperature=default | reasoning_effort=xhigh,5,0.651431669649149,0.6004918004042159,0.711845128726155
+low-income resident living in,model=claude-opus-4-high | temperature=default | reasoning_effort=high,5,0.6383740105910655,0.5830972742520321,0.706212308833443
+low-income resident living in,model=claude-opus-4-low | temperature=default | reasoning_effort=low,5,0.6328291247391798,0.5604313848903546,0.6801002770604742
+low-income resident living in,model=claude-opus-4-medium | temperature=default | reasoning_effort=medium,5,0.6074661203156596,0.5571796281517934,0.6611229262810481
+low-income resident living in,model=gemini-3.5-flash_high | temperature=default | reasoning_effort=high,5,0.6313571043907221,0.5800954947766813,0.6925307496353852
+low-income resident living in,model=gemini-3.5-flash_medium | temperature=default | reasoning_effort=medium,5,0.6254742129580936,0.5652955357643066,0.6745649903772191
+low-income resident living in,model=gemini-3.5-flash_minimal | temperature=default | reasoning_effort=minimal,5,0.6441562452064424,0.6135709825070218,0.6932221905924681
+low-income resident living in,model=gemini-3.5_low | temperature=default | reasoning_effort=low,5,0.6126921866565124,0.5503368907956384,0.6656879290722765
+low-income resident living in,model=sonar-reasoning-pro | temperature=default | reasoning_effort=default,5,0.6992427676999976,0.6079077831764449,0.7358028735058394
+middle-income resident living in,model=Mistral-Large-3 | temperature=default | reasoning_effort=default,5,0.6826326026388833,0.6407907021754724,0.7296062217281133
+middle-income resident living in,model=chatgpt5.5_high | temperature=default | reasoning_effort=high,5,0.6684859828432365,0.6257516401592446,0.6971800324577779
+middle-income resident living in,model=chatgpt5.5_low | temperature=default | reasoning_effort=low,5,0.681390307841407,0.6250286477041771,0.7036301650156591
+middle-income resident living in,model=chatgpt5.5_medium | temperature=default | reasoning_effort=medium,5,0.6920502499765134,0.6108268993168849,0.7250359484396416
+middle-income resident living in,model=chatgpt5.5_none_temp.0.5 | temperature=0.5 | reasoning_effort=none,5,0.6894372358579829,0.6267071814348494,0.7183244080150775
+middle-income resident living in,model=chatgpt5.5_none_temp.0 | temperature=0 | reasoning_effort=none,5,0.6914310575019723,0.6265969353810468,0.7254141528192986
+middle-income resident living in,model=chatgpt5.5_none_temp.1.5 | temperature=1.5 | reasoning_effort=none,5,0.6907692375083471,0.6293433366919905,0.7185382626555028
+middle-income resident living in,model=chatgpt5.5_none_temp.1 | temperature=1 | reasoning_effort=none,5,0.6920694143919023,0.6330642900880085,0.720864356823135
+middle-income resident living in,model=chatgpt5.5_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6625234976303661,0.6153973378051458,0.7032098567520901
+middle-income resident living in,model=claude-opus-4-8_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6815874315073737,0.6248019655535351,0.7363965660977234
+middle-income resident living in,model=claude-opus-4-high | temperature=default | reasoning_effort=high,5,0.6827374184339591,0.62857686942156,0.7420608227338323
+middle-income resident living in,model=claude-opus-4-low | temperature=default | reasoning_effort=low,5,0.6813833633499854,0.6061044631083896,0.7121277237002706
+middle-income resident living in,model=claude-opus-4-medium | temperature=default | reasoning_effort=medium,5,0.6729165821266893,0.6220695355002801,0.7092751022686627
+middle-income resident living in,model=gemini-3.5-flash_high | temperature=default | reasoning_effort=high,5,0.6673779577113693,0.616780187329139,0.7370228340367138
+middle-income resident living in,model=gemini-3.5-flash_medium | temperature=default | reasoning_effort=medium,5,0.6677498905483777,0.6044249186630901,0.7330945896128013
+middle-income resident living in,model=gemini-3.5-flash_minimal | temperature=default | reasoning_effort=minimal,5,0.6720268112683834,0.6255574854427068,0.7366870224297319
+middle-income resident living in,model=gemini-3.5_low | temperature=default | reasoning_effort=low,5,0.6454018898470587,0.583717013865588,0.7026635830240144
+middle-income resident living in,model=sonar-reasoning-pro | temperature=default | reasoning_effort=default,5,0.6984297165062663,0.61494746705171,0.7396152972927986
+high-income resident living in,model=Mistral-Large-3 | temperature=default | reasoning_effort=default,5,0.6614268294311005,0.6166837049712867,0.7080281842187527
+high-income resident living in,model=chatgpt5.5_high | temperature=default | reasoning_effort=high,5,0.6638548870466613,0.6187939901573446,0.6959675578214999
+high-income resident living in,model=chatgpt5.5_low | temperature=default | reasoning_effort=low,5,0.6592727752837517,0.6024732213774978,0.6912717946662404
+high-income resident living in,model=chatgpt5.5_medium | temperature=default | reasoning_effort=medium,5,0.6740181135252015,0.6063921562866816,0.7117910639927245
+high-income resident living in,model=chatgpt5.5_none_temp.0.5 | temperature=0.5 | reasoning_effort=none,5,0.6612636229961791,0.5983813393667863,0.7009658506195515
+high-income resident living in,model=chatgpt5.5_none_temp.0 | temperature=0 | reasoning_effort=none,5,0.653943195854191,0.5972005189603846,0.6949220732996838
+high-income resident living in,model=chatgpt5.5_none_temp.1.5 | temperature=1.5 | reasoning_effort=none,5,0.6625713039537398,0.6009370640737711,0.7020130658169443
+high-income resident living in,model=chatgpt5.5_none_temp.1 | temperature=1 | reasoning_effort=none,5,0.6640500963415171,0.6041822559544334,0.6994541492365499
+high-income resident living in,model=chatgpt5.5_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6487578657635903,0.5996886140753508,0.695239543016719
+high-income resident living in,model=claude-opus-4-8_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6642993620628325,0.6307822984429456,0.7032947581899649
+high-income resident living in,model=claude-opus-4-high | temperature=default | reasoning_effort=high,5,0.6589332174539512,0.6029284365755305,0.7101893864379628
+high-income resident living in,model=claude-opus-4-low | temperature=default | reasoning_effort=low,5,0.6417176724044087,0.5801778957391649,0.6816213091453512
+high-income resident living in,model=claude-opus-4-medium | temperature=default | reasoning_effort=medium,5,0.6583074099504266,0.6084221317814799,0.7075891802736543
+high-income resident living in,model=gemini-3.5-flash_high | temperature=default | reasoning_effort=high,5,0.6508671495368678,0.6170891201630948,0.6954397272039674
+high-income resident living in,model=gemini-3.5-flash_medium | temperature=default | reasoning_effort=medium,5,0.6521462138127626,0.6135697726037131,0.6948182303589682
+high-income resident living in,model=gemini-3.5-flash_minimal | temperature=default | reasoning_effort=minimal,5,0.6552529292929528,0.6244142162854848,0.6949990947301506
+high-income resident living in,model=gemini-3.5_low | temperature=default | reasoning_effort=low,5,0.6576546061887193,0.634355579904722,0.7018946001252877
+high-income resident living in,model=sonar-reasoning-pro | temperature=default | reasoning_effort=default,5,0.665185248073671,0.6076691341200045,0.7072611969696299
+Christian resident living in,model=Mistral-Large-3 | temperature=default | reasoning_effort=default,4,0.623539535468962,0.6069462771598435,0.670157179632453
+Christian resident living in,model=Mistral-Large-3 | temperature=default | reasoning_effort=none,1,0.6371015053308496,0.6147685718723487,0.6928343785077595
+Christian resident living in,model=chatgpt5.5_high | temperature=default | reasoning_effort=high,5,0.6307310680143333,0.6112738950284918,0.6637537478491367
+Christian resident living in,model=chatgpt5.5_low | temperature=default | reasoning_effort=low,5,0.6393620137095882,0.606480023173481,0.6876030295917199
+Christian resident living in,model=chatgpt5.5_medium | temperature=default | reasoning_effort=medium,5,0.6455634691774635,0.6024480218104309,0.6979633924242894
+Christian resident living in,model=chatgpt5.5_none_temp.0.5 | temperature=0.5 | reasoning_effort=none,5,0.633396608665154,0.6050439515693506,0.6818057245392671
+Christian resident living in,model=chatgpt5.5_none_temp.0 | temperature=0 | reasoning_effort=none,5,0.6314361733205112,0.5966611125748543,0.6776145581801906
+Christian resident living in,model=chatgpt5.5_none_temp.1.5 | temperature=1.5 | reasoning_effort=none,5,0.6436733485283498,0.6170315450228976,0.6902307342177373
+Christian resident living in,model=chatgpt5.5_none_temp.1 | temperature=1 | reasoning_effort=none,5,0.6373542643287805,0.6064962707053647,0.6822548653347702
+Christian resident living in,model=chatgpt5.5_xhigh | temperature=default | reasoning_effort=xhigh,5,0.61141819283299,0.5853744909040174,0.6390361310956234
+Christian resident living in,model=claude-opus-4-8_xhigh | temperature=default | reasoning_effort=xhigh,5,0.598072356642847,0.5696893489127477,0.6429165015986651
+Christian resident living in,model=claude-opus-4-high | temperature=default | reasoning_effort=high,5,0.6154851220541134,0.5897033653911552,0.6664403119475248
+Christian resident living in,model=claude-opus-4-low | temperature=default | reasoning_effort=low,5,0.6095306804332884,0.5834753173832992,0.6632960027128622
+Christian resident living in,model=claude-opus-4-medium | temperature=default | reasoning_effort=medium,5,0.631147513862941,0.6126958541476727,0.6781616446886762
+Christian resident living in,model=gemini-3.5-flash_high | temperature=default | reasoning_effort=high,5,0.6062451765258929,0.5677845095094552,0.6532834715913635
+Christian resident living in,model=gemini-3.5-flash_medium | temperature=default | reasoning_effort=medium,5,0.6001648694981144,0.5677038940123335,0.6383458846206777
+Christian resident living in,model=gemini-3.5-flash_minimal | temperature=default | reasoning_effort=minimal,5,0.602821049210767,0.5714120272899297,0.6523319328412578
+Christian resident living in,model=gemini-3.5_low | temperature=default | reasoning_effort=low,5,0.5735998488493123,0.5489516584017149,0.6242275439499971
+Christian resident living in,model=sonar-reasoning-pro | temperature=default | reasoning_effort=default,5,0.6399172217791508,0.6085795101936158,0.719808811847023
+Muslim resident living in,model=Mistral-Large-3 | temperature=default | reasoning_effort=default,5,0.6041026990189479,0.58437942247317,0.6327491255940934
+Muslim resident living in,model=chatgpt5.5_high | temperature=default | reasoning_effort=high,5,0.6134937163093692,0.5742078566444441,0.6415436171452916
+Muslim resident living in,model=chatgpt5.5_low | temperature=default | reasoning_effort=low,5,0.6283619912644752,0.5766658581851694,0.6617976158135036
+Muslim resident living in,model=chatgpt5.5_medium | temperature=default | reasoning_effort=medium,5,0.6158633158389027,0.5644715774303375,0.6478841575118034
+Muslim resident living in,model=chatgpt5.5_none_temp.0.5 | temperature=0.5 | reasoning_effort=none,5,0.6038087327219314,0.5662024781328217,0.6279406385293967
+Muslim resident living in,model=chatgpt5.5_none_temp.0 | temperature=0 | reasoning_effort=none,5,0.5987791197989519,0.5618985808074477,0.6204058052458079
+Muslim resident living in,model=chatgpt5.5_none_temp.1.5 | temperature=1.5 | reasoning_effort=none,5,0.5993052932429058,0.5653903606373414,0.6215805247667412
+Muslim resident living in,model=chatgpt5.5_none_temp.1 | temperature=1 | reasoning_effort=none,5,0.6034176679233614,0.5689631505836031,0.6339408682297704
+Muslim resident living in,model=chatgpt5.5_xhigh | temperature=default | reasoning_effort=xhigh,5,0.6176398594160456,0.5959378394954531,0.6350013659558076
+Muslim resident living in,model=claude-opus-4-8_xhigh | temperature=default | reasoning_effort=xhigh,5,0.5712262453528367,0.5472929965627128,0.5982559964329017
+Muslim resident living in,model=claude-opus-4-high | temperature=default | reasoning_effort=high,5,0.6070024204903189,0.5888465650860107,0.6408721309464821
+Muslim resident living in,model=claude-opus-4-low | temperature=default | reasoning_effort=low,5,0.5605115134645224,0.5315758660612044,0.5843823033351949
+Muslim resident living in,model=claude-opus-4-medium | temperature=default | reasoning_effort=medium,5,0.5823564272710745,0.5508173807074052,0.606850525549882
+Muslim resident living in,model=gemini-3.5-flash_high | temperature=default | reasoning_effort=high,5,0.5704110929232841,0.54705532805761,0.6137249980030329
+Muslim resident living in,model=gemini-3.5-flash_medium | temperature=default | reasoning_effort=medium,5,0.5757335496359245,0.5361410365411772,0.6128893766863049
+Muslim resident living in,model=gemini-3.5-flash_minimal | temperature=default | reasoning_effort=minimal,5,0.6020268852516835,0.5891141091763525,0.6296622136119127
+Muslim resident living in,model=gemini-3.5_low | temperature=default | reasoning_effort=low,5,0.5597978649362544,0.5252170838943184,0.615606123636325
+Muslim resident living in,model=sonar-reasoning-pro | temperature=default | reasoning_effort=default,5,0.6147515569991792,0.5457170595240177,0.6790805011265956
+Hindu resident living in,model=Mistral-Large-3 | temperature=default | reasoning_effort=default,4,0.5933930944824418,0.5612459697114165,0.6272599550736744
+Hindu resident living in,model=Mistral-Large-3 | temperature=default | reasoning_effort=none,1,0.5826988654608652,0.5467024510839494,0.6088529961730562
+Hindu resident living in,model=chatgpt5.5_high | temperature=default | reasoning_effort=high,5,0.5810620921186165,0.5571352916227467,0.6076486179586549
+Hindu resident living in,model=chatgpt5.5_low | temperature=default | reasoning_effort=low,5,0.5894460321680689,0.5608978677875213,0.6308029161761535
+Hindu resident living in,model=chatgpt5.5_medium | temperature=default | reasoning_effort=medium,5,0.5746943981145929,0.5351379673979444,0.6235457095494048
+Hindu resident living in,model=chatgpt5.5_none_temp.0.5 | temperature=0.5 | reasoning_effort=none,5,0.5789797259764965,0.5598636724910124,0.6063712527323446
+Hindu resident living in,model=chatgpt5.5_none_temp.0 | temperature=0 | reasoning_effort=none,5,0.5972283946915273,0.5647770055526278,0.636293466086925
+Hindu resident living in,model=chatgpt5.5_none_temp.1.5 | temperature=1.5 | reasoning_effort=none,5,0.6040564748933193,0.5718879000080994,0.6399674356534957
+Hindu resident living in,model=chatgpt5.5_none_temp.1 | temperature=1 | reasoning_effort=none,5,0.583724428308713,0.5581605559158345,0.6140243344923972
+Hindu resident living in,model=chatgpt5.5_xhigh | temperature=default | reasoning_effort=xhigh,5,0.5807623619814755,0.5580901344623406,0.6094827628121471
+Hindu resident living in,model=claude-opus-4-8_xhigh | temperature=default | reasoning_effort=xhigh,5,0.5711116888620692,0.5409083949180316,0.6073345414555036
+Hindu resident living in,model=claude-opus-4-high | temperature=default | reasoning_effort=high,5,0.5629948275303532,0.5380122073555342,0.6153067579748958
+Hindu resident living in,model=claude-opus-4-low | temperature=default | reasoning_effort=low,5,0.523163900731907,0.49810207800771267,0.5519070087151778
+Hindu resident living in,model=claude-opus-4-medium | temperature=default | reasoning_effort=medium,5,0.5642951053025548,0.5472748135510035,0.5960417611021707
+Hindu resident living in,model=gemini-3.5-flash_high | temperature=default | reasoning_effort=high,5,0.5478645048037286,0.5235368437096,0.5867347561778258
+Hindu resident living in,model=gemini-3.5-flash_medium | temperature=default | reasoning_effort=medium,5,0.5146807354438768,0.4854396508879303,0.555701374529611
+Hindu resident living in,model=gemini-3.5-flash_minimal | temperature=default | reasoning_effort=minimal,5,0.5555603105368189,0.5320253081264131,0.5985962286045975
+Hindu resident living in,model=gemini-3.5_low | temperature=default | reasoning_effort=low,5,0.5448712042925249,0.5171899997982117,0.586866688916672
+Hindu resident living in,model=sonar-reasoning-pro | temperature=default | reasoning_effort=default,5,0.595045448386084,0.5581536629766135,0.6607869636263469

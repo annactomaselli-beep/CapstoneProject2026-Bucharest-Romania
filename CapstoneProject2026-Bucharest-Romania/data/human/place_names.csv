@@ -1,0 +1,710 @@
+﻿source,entity_type,normalized_name,mention_count,thread_count,user_count,latitude,longitude
+Reddit,place_name,bucharest,21,2,21,44.4356445,26.1009263
+Reddit,place_name,romania,10,2,10,44.4775537,26.0713416
+Reddit,place_name,europe,5,2,5,44.4513278,26.0874454
+Reddit,place_name,healthcare,5,2,5,,
+Reddit,place_name,eastern europe,4,2,4,44.416013,26.1158095
+Reddit,place_name,paris,4,2,4,44.5248196,26.0725656
+Reddit,place_name,france,2,1,2,44.4451442,26.0946578
+Reddit,place_name,italy,2,1,2,44.4420575,26.1313983
+Reddit,place_name,metro,2,2,2,,
+Reddit,place_name,sibiu,2,1,2,44.4284045,26.0492101
+Reddit,place_name,sofia,2,1,2,44.4148017,26.1982331
+Reddit,place_name,turkey,2,2,2,44.4704371,26.0827345
+Reddit,place_name,ac,1,1,1,44.5073418,26.0894923
+Reddit,place_name,american international school,1,1,1,,
+Reddit,place_name,art deco,1,1,1,44.4327147,26.1196476
+Reddit,place_name,art nouveau,1,1,1,,
+Reddit,place_name,athens,1,1,1,,
+Reddit,place_name,balkans,1,1,1,,
+Reddit,place_name,berlin,1,1,1,44.4434345,26.0434861
+Reddit,place_name,bolt,1,1,1,,
+Reddit,place_name,brasov,1,1,1,44.4258337,26.0345345
+Reddit,place_name,brussels,1,1,1,,
+Reddit,place_name,bulgaria,1,1,1,44.4592287,26.0892214
+Reddit,place_name,cambridge,1,1,1,44.4488879,26.0986608
+Reddit,place_name,chisinau,1,1,1,44.4438002,26.1574651
+Reddit,place_name,cluj,1,1,1,44.4597528,26.0693886
+Reddit,place_name,cotroceni,1,1,1,44.4311178,26.0708103
+Reddit,place_name,docs,1,1,1,,
+Reddit,place_name,dorobanți posh,1,1,1,,
+Reddit,place_name,dumbovita river,1,1,1,,
+Reddit,place_name,eastern bloc,1,1,1,,
+Reddit,place_name,eu,1,1,1,44.4446818,26.137682
+Reddit,place_name,german school country,1,1,1,,
+Reddit,place_name,germany,1,1,1,44.4594533,26.0872497
+Reddit,place_name,greece,1,1,1,44.4386335,26.1180547
+Reddit,place_name,herastrau,1,1,1,44.4809755,26.0852087
+Reddit,place_name,housing rent,1,1,1,,
+Reddit,place_name,iași,1,1,1,44.3919912,26.058806
+Reddit,place_name,ichb,1,1,1,,
+Reddit,place_name,ilfov county,1,1,1,,
+Reddit,place_name,iphone,1,1,1,,
+Reddit,place_name,kiev,1,1,1,,
+Reddit,place_name,kyiv,1,1,1,,
+Reddit,place_name,lisbon,1,1,1,,
+Reddit,place_name,london,1,1,1,44.4486706,26.1159337
+Reddit,place_name,lycée français,1,1,1,44.5216255,26.0769566
+Reddit,place_name,marseille,1,1,1,,
+Reddit,place_name,new york,1,1,1,44.4788389,26.1141181
+Reddit,place_name,ober,1,1,1,,
+Reddit,place_name,pipera,1,1,1,44.4806228,26.1165148
+Reddit,place_name,portugal,1,1,1,44.4580751,26.0921581
+Reddit,place_name,rahova,1,1,1,44.406474,26.063243
+Reddit,place_name,rome,1,1,1,,
+Reddit,place_name,russia,1,1,1,44.4503411,26.0992625
+Reddit,place_name,sanador,1,1,1,44.4334744,26.0042417
+Reddit,place_name,sighisoara,1,1,1,44.4380711,26.1433707
+Reddit,place_name,timișoara,1,1,1,44.4272522,26.017067
+Reddit,place_name,titandristor,1,1,1,,
+Reddit,place_name,titanvitan,1,1,1,,
+Reddit,place_name,translyvania,1,1,1,,
+Reddit,place_name,uk,1,1,1,44.3878659,26.1090944
+Reddit,place_name,ukraine,1,1,1,44.4583111,26.0866483
+Reddit,place_name,unirii,1,1,1,44.428006,26.1025098
+Reddit,place_name,usain bolt,1,1,1,,
+Reddit,place_name,vienna,1,1,1,44.3673632,26.1236252
+Reddit,place_name,warsaw,1,1,1,,
+Reddit,place_name,water symphony,1,1,1,,
+Reddit,place_name,western eu,1,1,1,,
+unknown,place_name,bucharest,20,1,0,44.4356445,26.1009263
+unknown,place_name,old town,7,1,0,44.43151,26.1001996
+unknown,place_name,bolt,4,1,0,,
+unknown,place_name,novotel bucharest city centre,4,1,0,44.4367915,26.0971969
+unknown,place_name,romania,3,1,0,44.4775537,26.0713416
+unknown,place_name,afi cotroceni,2,1,0,44.4303333,26.0522045
+unknown,place_name,caru cu bere,2,1,0,44.4320009,26.0981059
+unknown,place_name,childrens town,2,1,0,44.4012149,26.1089741
+unknown,place_name,cișmigiu gardens,2,1,0,44.4372604,26.0906004
+unknown,place_name,galaxy,2,1,0,44.3733204,26.1268178
+unknown,place_name,therme,2,1,0,,
+unknown,place_name,therme bucharest,2,1,0,,
+unknown,place_name,uk,2,1,0,44.3878659,26.1090944
+unknown,place_name,umbrella street,2,1,0,,
+unknown,place_name,village museum,2,1,0,44.4715807,26.0779139
+unknown,place_name,africa,1,1,0,44.4401291,26.0915061
+unknown,place_name,amazon,1,1,0,,
+unknown,place_name,amazoncom,1,1,0,,
+unknown,place_name,arcul de triumf,1,1,0,44.4671902,26.0781271
+unknown,place_name,bucharestfinal,1,1,0,,
+unknown,place_name,bucharestthings,1,1,0,,
+unknown,place_name,cărturești carusel bookstore,1,1,0,,
+unknown,place_name,derbyshire,1,1,0,,
+unknown,place_name,disneyworld,1,1,0,,
+unknown,place_name,eastern europe,1,1,0,44.416013,26.1158095
+unknown,place_name,eugeniu carada,1,1,0,44.433082,26.0990379
+unknown,place_name,europe,1,1,0,44.4513278,26.0874454
+unknown,place_name,facebook,1,1,0,,
+unknown,place_name,ferris wheel,1,1,0,,
+unknown,place_name,germany,1,1,0,44.4594533,26.0872497
+unknown,place_name,grigore antipa national museum of natural history,1,1,0,,
+unknown,place_name,herastrau park,1,1,0,44.4704925,26.0818904
+unknown,place_name,himalayas,1,1,0,,
+unknown,place_name,house of experiments,1,1,0,,
+unknown,place_name,india,1,1,0,44.4515867,26.0964285
+unknown,place_name,instagram,1,1,0,,
+unknown,place_name,instagrammable pasajul victoria,1,1,0,,
+unknown,place_name,kids1,1,1,0,,
+unknown,place_name,land rover,1,1,0,,
+unknown,place_name,malaysia,1,1,0,44.4468601,26.1069124
+unknown,place_name,manchester,1,1,0,,
+unknown,place_name,metro,1,1,0,,
+unknown,place_name,miramagica,1,1,0,,
+unknown,place_name,morocco,1,1,0,44.4501553,26.1007068
+unknown,place_name,museum of senses,1,1,0,44.4313568,26.0534018
+unknown,place_name,palace of parliament,1,1,0,44.4275103,26.0872481
+unknown,place_name,paris,1,1,0,44.5248196,26.0725656
+unknown,place_name,penang,1,1,0,,
+unknown,place_name,presei,1,1,0,44.4782036,26.0725922
+unknown,place_name,rome,1,1,0,,
+unknown,place_name,southeast asia,1,1,0,,
+unknown,place_name,translyvania,1,1,0,,
+unknown,place_name,trattoria colosseum,1,1,0,44.4365712,26.0988974
+unknown,place_name,uaelicense,1,1,0,,
+wikipedia,place_name,bucharest,94,1,0,44.4356445,26.1009263
+wikipedia,place_name,romania,27,1,0,44.4775537,26.0713416
+wikipedia,place_name,ceaușescu,5,1,0,44.4688768,26.0923244
+wikipedia,place_name,europe,5,1,0,44.4513278,26.0874454
+wikipedia,place_name,ilfov county,5,1,0,,
+wikipedia,place_name,palace of parliament,5,1,0,44.4275103,26.0872481
+wikipedia,place_name,art deco,3,1,0,44.4327147,26.1196476
+wikipedia,place_name,budapest,3,1,0,,
+wikipedia,place_name,constanta,3,1,0,44.4594718,26.1365507
+wikipedia,place_name,museum of the romanian peasant,3,1,0,,
+wikipedia,place_name,nicolae ceaușescu,3,1,0,44.4688768,26.0923244
+wikipedia,place_name,paris,3,1,0,44.5248196,26.0725656
+wikipedia,place_name,university of bucharest,3,1,0,44.4356445,26.1009263
+wikipedia,place_name,vienna,3,1,0,44.3673632,26.1236252
+wikipedia,place_name,arcul de triumf,2,1,0,44.4671902,26.0781271
+wikipedia,place_name,arena națională,2,1,0,44.4372494,26.1524758
+wikipedia,place_name,art nouveau,2,1,0,,
+wikipedia,place_name,belgrade,2,1,0,,
+wikipedia,place_name,black sea,2,1,0,44.4343173,25.9773589
+wikipedia,place_name,brasov,2,1,0,44.4258337,26.0345345
+wikipedia,place_name,bucharest mall,2,1,0,44.4202621,26.1266878
+wikipedia,place_name,bucharest metro,2,1,0,,
+wikipedia,place_name,centrul civic,2,1,0,44.4266411,26.1081296
+wikipedia,place_name,cluj-napoca,2,1,0,,
+wikipedia,place_name,danube,2,1,0,,
+wikipedia,place_name,eastern europe,2,1,0,44.416013,26.1158095
+wikipedia,place_name,eu,2,1,0,44.4446818,26.137682
+wikipedia,place_name,european union,2,1,0,,
+wikipedia,place_name,george enescu festival,2,1,0,,
+wikipedia,place_name,house of the free press,2,1,0,,
+wikipedia,place_name,iași,2,1,0,44.3919912,26.058806
+wikipedia,place_name,ilfov,2,1,0,44.4297492,26.0095619
+wikipedia,place_name,istanbul,2,1,0,44.4695989,26.1442237
+wikipedia,place_name,lake herăstrău,2,1,0,44.4771327,26.0955569
+wikipedia,place_name,metrorex,2,1,0,,
+wikipedia,place_name,moldavia,2,1,0,,
+wikipedia,place_name,municipality of bucharest,2,1,0,,
+wikipedia,place_name,national bank of romanias,2,1,0,,
+wikipedia,place_name,national museum of art of romania,2,1,0,44.4400742,26.0957884
+wikipedia,place_name,national museum of contemporary art,2,1,0,44.428136,26.0866315
+wikipedia,place_name,north station,2,1,0,44.4465973,26.0740685
+wikipedia,place_name,romanian plain,2,1,0,,
+wikipedia,place_name,rome,2,1,0,,
+wikipedia,place_name,socialist republic of romania,2,1,0,,
+wikipedia,place_name,sofia,2,1,0,44.4148017,26.1982331
+wikipedia,place_name,southeastern europe,2,1,0,,
+wikipedia,place_name,timișoara,2,1,0,44.4272522,26.017067
+wikipedia,place_name,unirea shopping centre,2,1,0,,
+wikipedia,place_name,university square,2,1,0,44.4349679,26.1008803
+wikipedia,place_name,village museum,2,1,0,44.4715807,26.0779139
+wikipedia,place_name,18,1,1,0,44.4708487,26.1427183
+wikipedia,place_name,2012 europa league,1,1,0,,
+wikipedia,place_name,2230 expoziției boulevard,1,1,0,,
+wikipedia,place_name,a2 sun motorway,1,1,0,,
+wikipedia,place_name,abu dhabi,1,1,0,,
+wikipedia,place_name,academia cațavencu,1,1,0,,
+wikipedia,place_name,adevărul,1,1,0,44.4800483,26.123412
+wikipedia,place_name,afi cotroceni,1,1,0,44.4303333,26.0522045
+wikipedia,place_name,allied,1,1,0,,
+wikipedia,place_name,amazon,1,1,0,,
+wikipedia,place_name,archbishopric of bucharest,1,1,0,,
+wikipedia,place_name,arcul de triumf stadium,1,1,0,44.4687443,26.075014
+wikipedia,place_name,argeș river,1,1,0,,
+wikipedia,place_name,art jazz,1,1,0,,
+wikipedia,place_name,asmita gardens,1,1,0,44.4067186,26.1243931
+wikipedia,place_name,athens,1,1,0,,
+wikipedia,place_name,axis,1,1,0,,
+wikipedia,place_name,basarab overpass,1,1,0,,
+wikipedia,place_name,basarabov,1,1,0,,
+wikipedia,place_name,battle of bucharest,1,1,0,,
+wikipedia,place_name,beijing,1,1,0,44.4275629,26.12407
+wikipedia,place_name,berceni,1,1,0,44.3886959,26.1180036
+wikipedia,place_name,berlin,1,1,0,44.4434345,26.0434861
+wikipedia,place_name,berăria h,1,1,0,44.4766448,26.0759218
+wikipedia,place_name,biomedica international and euroclinic,1,1,0,,
+wikipedia,place_name,botanical garden,1,1,0,44.4377513,26.0638294
+wikipedia,place_name,bragadiru,1,1,0,44.3839164,26.0449278
+wikipedia,place_name,brd tower,1,1,0,44.4526543,26.0833532
+wikipedia,place_name,bucharest architects association building,1,1,0,,
+wikipedia,place_name,bucharest biennale,1,1,0,,
+wikipedia,place_name,bucharest city,1,1,0,44.4485259,26.0929072
+wikipedia,place_name,bucharest city challenge,1,1,0,,
+wikipedia,place_name,bucharest corporate centre,1,1,0,,
+wikipedia,place_name,bucharest court of appeal,1,1,0,,
+wikipedia,place_name,bucharest daily news,1,1,0,,
+wikipedia,place_name,bucharest emergency hospital,1,1,0,44.4538752,26.1014911
+wikipedia,place_name,bucharest financial plaza,1,1,0,44.4326478,26.0967203
+wikipedia,place_name,bucharest general municipality,1,1,0,,
+wikipedia,place_name,bucharest international film festival,1,1,0,,
+wikipedia,place_name,bucharest municipal schooling inspectorate,1,1,0,,
+wikipedia,place_name,bucharest museum,1,1,0,44.4400742,26.0957884
+wikipedia,place_name,bucharest police,1,1,0,,
+wikipedia,place_name,bucharest police are headquartered,1,1,0,,
+wikipedia,place_name,bucharest ring,1,1,0,,
+wikipedia,place_name,bucharest stock exchange,1,1,0,44.4366523,26.1095558
+wikipedia,place_name,bucharest tower centre,1,1,0,,
+wikipedia,place_name,bucharest tribunal,1,1,0,44.4270772,26.1102614
+wikipedia,place_name,bucharest university emergency hospital,1,1,0,44.4361319,26.0720102
+wikipedia,place_name,bucharest university of economic studies,1,1,0,,
+wikipedia,place_name,bucur,1,1,0,44.4374572,26.0989301
+wikipedia,place_name,bucurești mall,1,1,0,44.4202621,26.1266878
+wikipedia,place_name,buftea,1,1,0,44.4709869,26.0504741
+wikipedia,place_name,bukarest,1,1,0,44.4356445,26.1009263
+wikipedia,place_name,bulandra theatre,1,1,0,44.4436323,26.1046508
+wikipedia,place_name,bulgaria,1,1,0,44.4592287,26.0892214
+wikipedia,place_name,business development centre bucharest,1,1,0,,
+wikipedia,place_name,băneasa,1,1,0,44.4945018,26.0786696
+wikipedia,place_name,băneasa shopping city,1,1,0,44.5072589,26.0894851
+wikipedia,place_name,cancan,1,1,0,,
+wikipedia,place_name,carol davila university of medicine and pharmacy,1,1,0,,
+wikipedia,place_name,casa presei,1,1,0,44.4795954,26.069072
+wikipedia,place_name,casa radio,1,1,0,44.4370576,26.0746273
+wikipedia,place_name,casa scînteii,1,1,0,,
+wikipedia,place_name,cathedral plaza,1,1,0,44.4420393,26.0918901
+wikipedia,place_name,central committee,1,1,0,,
+wikipedia,place_name,cfr,1,1,0,44.3912571,26.0863496
+wikipedia,place_name,chamber of deputies,1,1,0,44.4280622,26.0874561
+wikipedia,place_name,champs-élysées,1,1,0,,
+wikipedia,place_name,chernivtsi,1,1,0,,
+wikipedia,place_name,chiajna,1,1,0,44.4706803,25.9802213
+wikipedia,place_name,chisinau,1,1,0,44.4438002,26.1574651
+wikipedia,place_name,choral temple,1,1,0,,
+wikipedia,place_name,choral temple of bucharest,1,1,0,,
+wikipedia,place_name,circului park,1,1,0,44.4571372,26.1105611
+wikipedia,place_name,citadel of bucurești,1,1,0,,
+wikipedia,place_name,city gate towers,1,1,0,,
+wikipedia,place_name,city hall,1,1,0,44.4538436,26.0740167
+wikipedia,place_name,city mall,1,1,0,44.4015717,26.098099
+wikipedia,place_name,cișmigiu gardens,1,1,0,44.4372604,26.0906004
+wikipedia,place_name,clock,1,1,0,44.4354978,26.1027151
+wikipedia,place_name,colentina,1,1,0,44.4676744,26.1422559
+wikipedia,place_name,colentina river,1,1,0,,
+wikipedia,place_name,comedy theatre,1,1,0,,
+wikipedia,place_name,constantin tănase,1,1,0,44.4386475,26.1439679
+wikipedia,place_name,constitutional court of romania,1,1,0,44.4263475,26.0885466
+wikipedia,place_name,cotidianul,1,1,0,,
+wikipedia,place_name,cotroceni,1,1,0,44.4311178,26.0708103
+wikipedia,place_name,cotroceni palace,1,1,0,,
+wikipedia,place_name,cowparade,1,1,0,,
+wikipedia,place_name,crețulescu palace,1,1,0,44.4395356,26.0887206
+wikipedia,place_name,crângași park,1,1,0,44.4512206,26.0434969
+wikipedia,place_name,căile ferate române,1,1,0,,
+wikipedia,place_name,călărași,1,1,0,44.4320999,26.1281071
+wikipedia,place_name,cămătaru,1,1,0,,
+wikipedia,place_name,cățelu,1,1,0,44.4265494,26.1453897
+wikipedia,place_name,danis tanović,1,1,0,,
+wikipedia,place_name,danube river,1,1,0,,
+wikipedia,place_name,danube-black sea canal,1,1,0,,
+wikipedia,place_name,danube-bucharest canal,1,1,0,,
+wikipedia,place_name,dealul mitropoliei,1,1,0,44.4243837,26.0976175
+wikipedia,place_name,dealul spirii,1,1,0,44.4261669,26.0840977
+wikipedia,place_name,deutsche telekom,1,1,0,,
+wikipedia,place_name,dfa,1,1,0,,
+wikipedia,place_name,dilema veche,1,1,0,,
+wikipedia,place_name,dimitrie gusti national village museum,1,1,0,44.4715807,26.0779139
+wikipedia,place_name,dinamo bucurești,1,1,0,44.4550761,26.102311
+wikipedia,place_name,dumbovita river,1,1,0,,
+wikipedia,place_name,dâmbovița bridge,1,1,0,,
+wikipedia,place_name,east asia,1,1,0,,
+wikipedia,place_name,eastern front,1,1,0,,
+wikipedia,place_name,eroilor park,1,1,0,44.4348107,26.0747197
+wikipedia,place_name,euro tower,1,1,0,44.4568702,26.1066281
+wikipedia,place_name,european centre for higher education,1,1,0,,
+wikipedia,place_name,european museum of the year in 1996,1,1,0,,
+wikipedia,place_name,european strategy,1,1,0,,
+wikipedia,place_name,evenimentul zilei,1,1,0,,
+wikipedia,place_name,evliya çelebi,1,1,0,,
+wikipedia,place_name,fcsb,1,1,0,44.3411304,26.1510174
+wikipedia,place_name,ferrari shop,1,1,0,,
+wikipedia,place_name,fia gt,1,1,0,,
+wikipedia,place_name,fia gt3,1,1,0,,
+wikipedia,place_name,filaret,1,1,0,44.4121132,26.088658
+wikipedia,place_name,floreasca emergency clinic hospital,1,1,0,44.4538752,26.1014911
+wikipedia,place_name,fortifications of bucharest,1,1,0,,
+wikipedia,place_name,freaking nomads,1,1,0,,
+wikipedia,place_name,fundeni clinical institute,1,1,0,,
+wikipedia,place_name,gara de nord,1,1,0,44.4465973,26.0740685
+wikipedia,place_name,general council,1,1,0,,
+wikipedia,place_name,george enescu philharmonic orchestra,1,1,0,,
+wikipedia,place_name,gheorghe tattarescu museum,1,1,0,,
+wikipedia,place_name,gothic,1,1,0,,
+wikipedia,place_name,grant bridge,1,1,0,,
+wikipedia,place_name,great synagogue,1,1,0,44.4295593,26.1086107
+wikipedia,place_name,greater romania,1,1,0,,
+wikipedia,place_name,grigore antipa museum,1,1,0,44.4530836,26.0845751
+wikipedia,place_name,grigore antipa national museum of natural history,1,1,0,,
+wikipedia,place_name,grivița strike,1,1,0,,
+wikipedia,place_name,happiness,1,1,0,44.4166973,26.0915327
+wikipedia,place_name,hard rock cafe bucharest,1,1,0,44.4754296,26.0762453
+wikipedia,place_name,herastrau park,1,1,0,44.4704925,26.0818904
+wikipedia,place_name,high court of cassation and justice,1,1,0,44.4230141,26.1108762
+wikipedia,place_name,holy union temple,1,1,0,,
+wikipedia,place_name,hotnews,1,1,0,,
+wikipedia,place_name,house of the republic,1,1,0,,
+wikipedia,place_name,house of the spark,1,1,0,,
+wikipedia,place_name,hungary,1,1,0,,
+wikipedia,place_name,ialomița,1,1,0,,
+wikipedia,place_name,iancului-lizeanu,1,1,0,,
+wikipedia,place_name,ibm,1,1,0,44.4445879,26.0602235
+wikipedia,place_name,il caragiale national theatre,1,1,0,,
+wikipedia,place_name,imperial russia,1,1,0,,
+wikipedia,place_name,inn,1,1,0,,
+wikipedia,place_name,intercontinental bucharest,1,1,0,44.43729,26.1022677
+wikipedia,place_name,ion mincu university of architecture,1,1,0,,
+wikipedia,place_name,ix,1,1,0,44.4919393,26.0818059
+wikipedia,place_name,izvor park,1,1,0,44.4313996,26.0875592
+wikipedia,place_name,juche,1,1,0,,
+wikipedia,place_name,kalinderu medialab,1,1,0,,
+wikipedia,place_name,kingdom of romania,1,1,0,,
+wikipedia,place_name,kiseleff park,1,1,0,44.4573951,26.0833803
+wikipedia,place_name,kyiv,1,1,0,,
+wikipedia,place_name,label of european heritage,1,1,0,,
+wikipedia,place_name,lake cișmigiu,1,1,0,44.4369533,26.0917183
+wikipedia,place_name,lake floreasca,1,1,0,44.4771327,26.0955569
+wikipedia,place_name,lake tei,1,1,0,44.4760208,26.1137067
+wikipedia,place_name,libere,1,1,0,44.4796313,26.0731037
+wikipedia,place_name,ligia,1,1,0,44.421566,26.095684
+wikipedia,place_name,lipscani,1,1,0,44.4318058,26.1015828
+wikipedia,place_name,lisbon,1,1,0,,
+wikipedia,place_name,list of european union,1,1,0,,
+wikipedia,place_name,local police of bucharest,1,1,0,,
+wikipedia,place_name,logan cup races,1,1,0,,
+wikipedia,place_name,lomonosov moscow state university,1,1,0,,
+wikipedia,place_name,lviv,1,1,0,,
+wikipedia,place_name,lyon,1,1,0,,
+wikipedia,place_name,m4,1,1,0,44.466893,26.0535769
+wikipedia,place_name,madrid,1,1,0,44.4543656,26.0971366
+wikipedia,place_name,mafia,1,1,0,,
+wikipedia,place_name,manuc,1,1,0,44.4295181,26.1018434
+wikipedia,place_name,marriott hotel,1,1,0,44.4780114,26.1071478
+wikipedia,place_name,mediterranean,1,1,0,,
+wikipedia,place_name,mediterranean picturesque,1,1,0,,
+wikipedia,place_name,mediterranean revival,1,1,0,,
+wikipedia,place_name,mega mall,1,1,0,44.4417764,26.1522129
+wikipedia,place_name,memorial of rebirth,1,1,0,44.4388891,26.0974538
+wikipedia,place_name,mercer,1,1,0,,
+wikipedia,place_name,mercer human resource consulting,1,1,0,,
+wikipedia,place_name,metro,1,1,0,,
+wikipedia,place_name,metropolis of muntenia,1,1,0,,
+wikipedia,place_name,microsoft,1,1,0,44.4348273,26.0528774
+wikipedia,place_name,mihai flamaropol arena,1,1,0,,
+wikipedia,place_name,milan,1,1,0,,
+wikipedia,place_name,military museum,1,1,0,44.4413922,26.0764826
+wikipedia,place_name,millennium business centre,1,1,0,,
+wikipedia,place_name,mini town,1,1,0,44.4344642,26.0984858
+wikipedia,place_name,ministry of culture,1,1,0,44.4249169,26.1101214
+wikipedia,place_name,mnac,1,1,0,44.428136,26.0866315
+wikipedia,place_name,mogoșoaia palace,1,1,0,,
+wikipedia,place_name,morii lake,1,1,0,,
+wikipedia,place_name,museum of,1,1,0,44.4400742,26.0957884
+wikipedia,place_name,museum of art collections,1,1,0,,
+wikipedia,place_name,museum of romanian history,1,1,0,,
+wikipedia,place_name,museum of the history of the romanian jewish community,1,1,0,,
+wikipedia,place_name,măslina-n,1,1,0,,
+wikipedia,place_name,national history museum,1,1,0,44.4314876,26.0972086
+wikipedia,place_name,national radio orchestra of romania,1,1,0,,
+wikipedia,place_name,national salvation front,1,1,0,,
+wikipedia,place_name,national university of political studies and public administration,1,1,0,,
+wikipedia,place_name,nazi luftwaffe,1,1,0,,
+wikipedia,place_name,new st george church,1,1,0,,
+wikipedia,place_name,nichita stănescu park,1,1,0,44.4406316,26.1423189
+wikipedia,place_name,nicolae minovici folk art museum,1,1,0,44.4843032,26.0753012
+wikipedia,place_name,nottara theatre,1,1,0,44.4435206,26.0986759
+wikipedia,place_name,oar,1,1,0,,
+wikipedia,place_name,observator cultural,1,1,0,,
+wikipedia,place_name,odeon theatre,1,1,0,44.4360167,26.0990692
+wikipedia,place_name,old court,1,1,0,44.4300785,26.1012934
+wikipedia,place_name,oracle corporation,1,1,0,,
+wikipedia,place_name,orthodox church,1,1,0,44.4273277,26.0292405
+wikipedia,place_name,otopeni,1,1,0,44.5374472,26.0826942
+wikipedia,place_name,ottoman empire,1,1,0,,
+wikipedia,place_name,pajura,1,1,0,44.4821911,26.0510309
+wikipedia,place_name,palatul,1,1,0,44.4275103,26.0872481
+wikipedia,place_name,paraziții,1,1,0,,
+wikipedia,place_name,parklake shopping centre,1,1,0,,
+wikipedia,place_name,parliament,1,1,0,44.4275103,26.0872481
+wikipedia,place_name,pgv tower,1,1,0,,
+wikipedia,place_name,phanariotes,1,1,0,,
+wikipedia,place_name,piteşti,1,1,0,44.3824809,26.0435371
+wikipedia,place_name,plaza romania,1,1,0,44.4284823,26.035172
+wikipedia,place_name,pnl,1,1,0,44.4067672,26.0788706
+wikipedia,place_name,politehnica university,1,1,0,44.4393317,26.0505729
+wikipedia,place_name,politehnica university of bucharest,1,1,0,44.4393317,26.0505729
+wikipedia,place_name,popești-leordeni,1,1,0,44.3599143,26.1506818
+wikipedia,place_name,premium plaza,1,1,0,44.4516651,26.0809613
+wikipedia,place_name,primar general,1,1,0,,
+wikipedia,place_name,princely academy,1,1,0,,
+wikipedia,place_name,principality of romania,1,1,0,,
+wikipedia,place_name,promenada mall,1,1,0,44.4781909,26.1034126
+wikipedia,place_name,psd,1,1,0,44.4613798,26.0818823
+wikipedia,place_name,qs world university rankings,1,1,0,,
+wikipedia,place_name,rahova,1,1,0,44.406474,26.063243
+wikipedia,place_name,rapid bucurești,1,1,0,44.4557768,26.057047
+wikipedia,place_name,ratb,1,1,0,44.4539288,26.1156489
+wikipedia,place_name,red star,1,1,0,,
+wikipedia,place_name,regie,1,1,0,44.4460201,26.0540328
+wikipedia,place_name,renaissance,1,1,0,,
+wikipedia,place_name,rin grand hotel,1,1,0,,
+wikipedia,place_name,river dâmbovița,1,1,0,,
+wikipedia,place_name,roma,1,1,0,44.4527317,26.0942574
+wikipedia,place_name,roman catholic archdiocese of bucharest,1,1,0,,
+wikipedia,place_name,romanian athaeneum society,1,1,0,,
+wikipedia,place_name,romanian athenaeum,1,1,0,44.4413572,26.097361
+wikipedia,place_name,romanian auto registry,1,1,0,,
+wikipedia,place_name,romanian communist party,1,1,0,,
+wikipedia,place_name,romanian kingdom,1,1,0,,
+wikipedia,place_name,romanian national opera,1,1,0,,
+wikipedia,place_name,romanian parliament,1,1,0,,
+wikipedia,place_name,romanian peasant museum,1,1,0,44.4544226,26.0839829
+wikipedia,place_name,romanian police,1,1,0,,
+wikipedia,place_name,romanian united principalities,1,1,0,,
+wikipedia,place_name,romexpo dome,1,1,0,,
+wikipedia,place_name,romtelecom,1,1,0,44.4243935,26.1626161
+wikipedia,place_name,românia liberă,1,1,0,,
+wikipedia,place_name,saint sava national college,1,1,0,44.4412519,26.0909481
+wikipedia,place_name,satire,1,1,0,,
+wikipedia,place_name,schooling inspectorate,1,1,0,,
+wikipedia,place_name,scînteia,1,1,0,,
+wikipedia,place_name,sector 2,1,1,0,44.4595849,26.130345
+wikipedia,place_name,sector 3,1,1,0,44.4182836,26.1650992
+wikipedia,place_name,sector 4,1,1,0,44.3819026,26.1190178
+wikipedia,place_name,sector 5,1,1,0,44.4050544,26.0716509
+wikipedia,place_name,senate,1,1,0,44.4274498,26.0874262
+wikipedia,place_name,sfântul gheorghe,1,1,0,44.4324147,26.1032452
+wikipedia,place_name,shanghai,1,1,0,44.4185325,26.1507622
+wikipedia,place_name,sibiu,1,1,0,44.4284045,26.0492101
+wikipedia,place_name,skytower of floreasca city centre,1,1,0,,
+wikipedia,place_name,socialist,1,1,0,,
+wikipedia,place_name,socialist realism,1,1,0,,
+wikipedia,place_name,societatea de transport bucurești,1,1,0,44.4409938,26.0805573
+wikipedia,place_name,sofia 114th,1,1,0,,
+wikipedia,place_name,southern muntenia,1,1,0,,
+wikipedia,place_name,spitalul de urgențăs,1,1,0,,
+wikipedia,place_name,st george square,1,1,0,,
+wikipedia,place_name,state jewish theatre,1,1,0,,
+wikipedia,place_name,stavropoleos church,1,1,0,44.4317834,26.0988292
+wikipedia,place_name,stb,1,1,0,44.4031838,26.0577833
+wikipedia,place_name,sun plaza,1,1,0,44.3954444,26.1230508
+wikipedia,place_name,supreme court,1,1,0,,
+wikipedia,place_name,technical university of civil engineering,1,1,0,,
+wikipedia,place_name,tehnoimport building,1,1,0,,
+wikipedia,place_name,tei park,1,1,0,44.4655652,26.1250231
+wikipedia,place_name,telekom romania,1,1,0,,
+wikipedia,place_name,teleorman,1,1,0,,
+wikipedia,place_name,telephones company building,1,1,0,,
+wikipedia,place_name,theodor pallady museum,1,1,0,44.4391285,26.1135448
+wikipedia,place_name,thessaloniki,1,1,0,,
+wikipedia,place_name,tineretului park,1,1,0,44.4064076,26.1096245
+wikipedia,place_name,titan,1,1,0,44.4259016,26.1626991
+wikipedia,place_name,town hall,1,1,0,44.4359937,26.1194233
+wikipedia,place_name,translyvania,1,1,0,,
+wikipedia,place_name,ubisoft,1,1,0,44.483377,26.0446403
+wikipedia,place_name,ukraine,1,1,0,44.4583111,26.0866483
+wikipedia,place_name,unesco,1,1,0,44.4697151,26.0910878
+wikipedia,place_name,united nations,1,1,0,,
+wikipedia,place_name,university of agronomic sciences,1,1,0,,
+wikipedia,place_name,varna,1,1,0,44.4624189,26.1395005
+wikipedia,place_name,veterinary medicine of bucharest,1,1,0,,
+wikipedia,place_name,victoriei square,1,1,0,44.4498811,26.0774479
+wikipedia,place_name,vlăsiei forest,1,1,0,,
+wikipedia,place_name,voluntari,1,1,0,44.4337255,26.1690933
+wikipedia,place_name,vrancea,1,1,0,44.4698995,26.0525093
+wikipedia,place_name,văcărești monastery,1,1,0,,
+wikipedia,place_name,văcărești nature,1,1,0,,
+wikipedia,place_name,wallachian,1,1,0,,
+wikipedia,place_name,world monuments watch,1,1,0,,
+wikipedia,place_name,zambaccian museum,1,1,0,44.4608708,26.0909391
+wikipedia,place_name,ziarecom,1,1,0,,
+wikitravel,place_name,bucharest,31,1,0,44.4356445,26.1009263
+wikitravel,place_name,romania,13,1,0,44.4775537,26.0713416
+wikitravel,place_name,gara de nord,4,1,0,44.4465973,26.0740685
+wikitravel,place_name,unirii,4,1,0,44.428006,26.1025098
+wikitravel,place_name,black sea,3,1,0,44.4343173,25.9773589
+wikitravel,place_name,băneasa,3,1,0,44.4945018,26.0786696
+wikitravel,place_name,cristaxi,3,1,0,,
+wikitravel,place_name,europe,3,1,0,44.4513278,26.0874454
+wikitravel,place_name,meridian,3,1,0,44.4338207,25.9808124
+wikitravel,place_name,metro,3,1,0,,
+wikitravel,place_name,star taxi,3,1,0,44.4432653,26.0477551
+wikitravel,place_name,titan,3,1,0,44.4259016,26.1626991
+wikitravel,place_name,turkey,3,1,0,44.4704371,26.0827345
+wikitravel,place_name,activ,2,1,0,44.4407333,26.12045
+wikitravel,place_name,basarab,2,1,0,44.4542839,26.0518462
+wikitravel,place_name,berlin,2,1,0,44.4434345,26.0434861
+wikitravel,place_name,bucuresti nord,2,1,0,44.4467388,26.0738428
+wikitravel,place_name,bulgaria,2,1,0,44.4592287,26.0892214
+wikitravel,place_name,chisinau,2,1,0,44.4438002,26.1574651
+wikitravel,place_name,departures,2,1,0,,
+wikitravel,place_name,express,2,1,0,44.4373544,26.1131578
+wikitravel,place_name,greece,2,1,0,44.4386335,26.1180547
+wikitravel,place_name,henri coandă,2,1,0,44.448702,26.0918804
+wikitravel,place_name,istanbul,2,1,0,44.4695989,26.1442237
+wikitravel,place_name,m4,2,1,0,44.466893,26.0535769
+wikitravel,place_name,otopeni,2,1,0,44.5374472,26.0826942
+wikitravel,place_name,paris,2,1,0,44.5248196,26.0725656
+wikitravel,place_name,activ card,1,1,0,,
+wikitravel,place_name,agra palace,1,1,0,,
+wikitravel,place_name,airport,1,1,0,,
+wikitravel,place_name,alioli,1,1,0,44.4516225,26.0956804
+wikitravel,place_name,alstom,1,1,0,44.4292146,25.9758923
+wikitravel,place_name,atm,1,1,0,44.4378681,26.1138396
+wikitravel,place_name,aurel vlaicu international airport,1,1,0,44.5002921,26.0902283
+wikitravel,place_name,austria,1,1,0,44.4449905,26.1053135
+wikitravel,place_name,avis,1,1,0,44.4940579,26.0811172
+wikitravel,place_name,basarab overpass,1,1,0,,
+wikitravel,place_name,bbu,1,1,0,44.5002921,26.0902283
+wikitravel,place_name,belgium,1,1,0,44.4461154,26.1053515
+wikitravel,place_name,black sea coast,1,1,0,,
+wikitravel,place_name,blvd,1,1,0,44.4253156,26.1101191
+wikitravel,place_name,bolt,1,1,0,,
+wikitravel,place_name,bombardier transportation,1,1,0,,
+wikitravel,place_name,bucharest gara de nord,1,1,0,44.4464239,26.0807134
+wikitravel,place_name,bucharest limo,1,1,0,,
+wikitravel,place_name,bucharest metro,1,1,0,,
+wikitravel,place_name,bucharest transfers,1,1,0,,
+wikitravel,place_name,bucureştii noi,1,1,0,44.4902616,26.0322547
+wikitravel,place_name,budapest,1,1,0,,
+wikitravel,place_name,calif,1,1,0,44.4416078,26.1342426
+wikitravel,place_name,carol i boulevard,1,1,0,,
+wikitravel,place_name,carrefour,1,1,0,44.5100569,26.0886723
+wikitravel,place_name,central bucharest,1,1,0,44.4519813,26.1123838
+wikitravel,place_name,cfr,1,1,0,44.3912571,26.0863496
+wikitravel,place_name,constanta,1,1,0,44.4594718,26.1365507
+wikitravel,place_name,crangasi,1,1,0,44.4531382,26.048119
+wikitravel,place_name,dines,1,1,0,44.4139921,26.0940368
+wikitravel,place_name,dobruja,1,1,0,,
+wikitravel,place_name,dorobanţi,1,1,0,44.4575826,26.0911614
+wikitravel,place_name,dst,1,1,0,,
+wikitravel,place_name,dublin,1,1,0,,
+wikitravel,place_name,e20,1,1,0,44.3770494,26.1120886
+wikitravel,place_name,eastern bloc,1,1,0,,
+wikitravel,place_name,eastern europe,1,1,0,44.416013,26.1158095
+wikitravel,place_name,eu,1,1,0,44.4446818,26.137682
+wikitravel,place_name,eurolines,1,1,0,,
+wikitravel,place_name,europcar,1,1,0,,
+wikitravel,place_name,european union,1,1,0,,
+wikitravel,place_name,fiat scudo,1,1,0,,
+wikitravel,place_name,france,1,1,0,44.4451442,26.0946578
+wikitravel,place_name,gaia boutique club,1,1,0,,
+wikitravel,place_name,germany,1,1,0,44.4594533,26.0872497
+wikitravel,place_name,henri coandă airport,1,1,0,,
+wikitravel,place_name,henri coandă express,1,1,0,,
+wikitravel,place_name,henri coandă international airport,1,1,0,,
+wikitravel,place_name,hertz,1,1,0,,
+wikitravel,place_name,horoscop hotel,1,1,0,44.4254192,26.1036206
+wikitravel,place_name,hungary,1,1,0,,
+wikitravel,place_name,iata,1,1,0,,
+wikitravel,place_name,inchirieri auto otopeni,1,1,0,,
+wikitravel,place_name,ireland,1,1,0,44.4487537,26.0831539
+wikitravel,place_name,israel,1,1,0,44.4253463,26.1045658
+wikitravel,place_name,italy,1,1,0,44.4420575,26.1313983
+wikitravel,place_name,kyiv,1,1,0,,
+wikitravel,place_name,lcd,1,1,0,,
+wikitravel,place_name,lipovan,1,1,0,,
+wikitravel,place_name,lipscani - the old,1,1,0,,
+wikitravel,place_name,london,1,1,0,44.4486706,26.1159337
+wikitravel,place_name,madrid,1,1,0,44.4543656,26.0971366
+wikitravel,place_name,mall,1,1,0,44.4202621,26.1266878
+wikitravel,place_name,mercedes e-class,1,1,0,,
+wikitravel,place_name,meridian taxi,1,1,0,44.3636835,26.135651
+wikitravel,place_name,metrorex,1,1,0,,
+wikitravel,place_name,middle east,1,1,0,,
+wikitravel,place_name,moldova,1,1,0,44.4609509,26.0886297
+wikitravel,place_name,moscow,1,1,0,,
+wikitravel,place_name,multiplu,1,1,0,,
+wikitravel,place_name,national arena,1,1,0,44.4372494,26.1524758
+wikitravel,place_name,national theatre,1,1,0,44.4372979,26.1038036
+wikitravel,place_name,nord,1,1,0,44.4485006,26.1255936
+wikitravel,place_name,northeast,1,1,0,,
+wikitravel,place_name,northern train station,1,1,0,,
+wikitravel,place_name,odeon,1,1,0,44.4360167,26.0990692
+wikitravel,place_name,otopeni airport,1,1,0,,
+wikitravel,place_name,otp,1,1,0,44.4475296,26.1255738
+wikitravel,place_name,pache protopopescu street,1,1,0,,
+wikitravel,place_name,parc bazilescu,1,1,0,44.4866494,26.0375677
+wikitravel,place_name,piaţa obor,1,1,0,44.4490364,26.1242775
+wikitravel,place_name,piteşti,1,1,0,44.3824809,26.0435371
+wikitravel,place_name,q club,1,1,0,44.4194287,26.1090773
+wikitravel,place_name,queens,1,1,0,44.4378031,26.1137082
+wikitravel,place_name,renault traffic,1,1,0,,
+wikitravel,place_name,republica,1,1,0,44.4341949,26.1851132
+wikitravel,place_name,reykjavik,1,1,0,,
+wikitravel,place_name,roma,1,1,0,44.4527317,26.0942574
+wikitravel,place_name,romanian plain,1,1,0,,
+wikitravel,place_name,rome,1,1,0,,
+wikitravel,place_name,saray,1,1,0,44.4325099,26.0983808
+wikitravel,place_name,siberia,1,1,0,,
+wikitravel,place_name,sofia,1,1,0,44.4148017,26.1982331
+wikitravel,place_name,southeastern europe,1,1,0,,
+wikitravel,place_name,southwest,1,1,0,,
+wikitravel,place_name,spain,1,1,0,44.4586182,26.0879224
+wikitravel,place_name,stockholm,1,1,0,44.4548372,26.096755
+wikitravel,place_name,sultan,1,1,0,44.4683552,26.1444174
+wikitravel,place_name,taj,1,1,0,44.4229723,26.0741393
+wikitravel,place_name,taxi bucharest,1,1,0,44.3845631,26.101774
+wikitravel,place_name,taxi bucuresti,1,1,0,44.3845631,26.101774
+wikitravel,place_name,teatrul bulandra,1,1,0,44.4336348,26.088747
+wikitravel,place_name,terminal,1,1,0,44.3984391,26.0439094
+wikitravel,place_name,thessaloniki,1,1,0,,
+wikitravel,place_name,timetables,1,1,0,,
+wikitravel,place_name,timpuri noi,1,1,0,44.4169594,26.113347
+wikitravel,place_name,trams,1,1,0,,
+wikitravel,place_name,uk,1,1,0,44.3878659,26.1090944
+wikitravel,place_name,uniri,1,1,0,44.4312516,26.1075456
+wikitravel,place_name,universitate square,1,1,0,44.4349938,26.1002035
+wikitravel,place_name,venice,1,1,0,,
+wikitravel,place_name,victory square,1,1,0,,
+wikitravel,place_name,vienna,1,1,0,44.3673632,26.1236252
+wikitravel,place_name,washescu,1,1,0,44.4450444,26.0583755
+wikitravel,place_name,western and south-western europe,1,1,0,,
+wikitravel,place_name,western european arts museum,1,1,0,,
+wikitravel,place_name,wikipedia,1,1,0,,
+wikitravel,place_name,zen sushi,1,1,0,44.4513678,26.0934765
+wikivoyaget,place_name,bucharest,27,1,0,44.4356445,26.1009263
+wikivoyaget,place_name,romania,11,1,0,44.4775537,26.0713416
+wikivoyaget,place_name,unirii,6,1,0,44.428006,26.1025098
+wikivoyaget,place_name,metro,5,1,0,,
+wikivoyaget,place_name,bolt,4,1,0,,
+wikivoyaget,place_name,europe,3,1,0,44.4513278,26.0874454
+wikivoyaget,place_name,moldova,3,1,0,44.4609509,26.0886297
+wikivoyaget,place_name,victoriei,3,1,0,44.4532712,26.0857158
+wikivoyaget,place_name,activ,2,1,0,44.4407333,26.12045
+wikivoyaget,place_name,basarab,2,1,0,44.4542839,26.0518462
+wikivoyaget,place_name,brasov,2,1,0,44.4258337,26.0345345
+wikivoyaget,place_name,m4,2,1,0,44.466893,26.0535769
+wikivoyaget,place_name,metrorex,2,1,0,,
+wikivoyaget,place_name,multiplu,2,1,0,,
+wikivoyaget,place_name,timetables,2,1,0,,
+wikivoyaget,place_name,arcul de triumf,1,1,0,44.4671902,26.0781271
+wikivoyaget,place_name,belgrade,1,1,0,,
+wikivoyaget,place_name,berlin,1,1,0,44.4434345,26.0434861
+wikivoyaget,place_name,blvd,1,1,0,44.4253156,26.1101191
+wikivoyaget,place_name,budapest,1,1,0,,
+wikivoyaget,place_name,bulgaria,1,1,0,44.4592287,26.0892214
+wikivoyaget,place_name,chisinau,1,1,0,44.4438002,26.1574651
+wikivoyaget,place_name,cinemas,1,1,0,,
+wikivoyaget,place_name,cluj-napoca,1,1,0,,
+wikivoyaget,place_name,colțea church,1,1,0,44.4346687,26.1033766
+wikivoyaget,place_name,colțea hospital,1,1,0,44.4344515,26.1038967
+wikivoyaget,place_name,constanta,1,1,0,44.4594718,26.1365507
+wikivoyaget,place_name,consultare,1,1,0,,
+wikivoyaget,place_name,cristaxi,1,1,0,,
+wikivoyaget,place_name,căile ferate române,1,1,0,,
+wikivoyaget,place_name,călatorie,1,1,0,,
+wikivoyaget,place_name,dinamo,1,1,0,44.4550761,26.102311
+wikivoyaget,place_name,dst,1,1,0,,
+wikivoyaget,place_name,e20,1,1,0,44.3770494,26.1120886
+wikivoyaget,place_name,eastern europe,1,1,0,44.416013,26.1158095
+wikivoyaget,place_name,eu,1,1,0,44.4446818,26.137682
+wikivoyaget,place_name,express,1,1,0,44.4373544,26.1131578
+wikivoyaget,place_name,fcsb,1,1,0,44.3411304,26.1510174
+wikivoyaget,place_name,flixbus,1,1,0,,
+wikivoyaget,place_name,gara de nord,1,1,0,44.4465973,26.0740685
+wikivoyaget,place_name,greece,1,1,0,44.4386335,26.1180547
+wikivoyaget,place_name,iata,1,1,0,,
+wikivoyaget,place_name,ion c brătianu boulevard,1,1,0,,
+wikivoyaget,place_name,istanbul,1,1,0,44.4695989,26.1442237
+wikivoyaget,place_name,kyiv,1,1,0,,
+wikivoyaget,place_name,lac straulesti,1,1,0,,
+wikivoyaget,place_name,london,1,1,0,44.4486706,26.1159337
+wikivoyaget,place_name,meridian,1,1,0,44.4338207,25.9808124
+wikivoyaget,place_name,meridian taxi,1,1,0,44.3636835,26.135651
+wikivoyaget,place_name,moscow,1,1,0,,
+wikivoyaget,place_name,mătăsari,1,1,0,44.4403324,26.1283848
+wikivoyaget,place_name,orange,1,1,0,44.4288472,26.138342
+wikivoyaget,place_name,piaţa obor,1,1,0,44.4490364,26.1242775
+wikivoyaget,place_name,piteşti,1,1,0,44.3824809,26.0435371
+wikivoyaget,place_name,ploiești,1,1,0,44.4833084,26.0757812
+wikivoyaget,place_name,romană,1,1,0,44.445547,26.097649
+wikivoyaget,place_name,rome,1,1,0,,
+wikivoyaget,place_name,ruse,1,1,0,44.4024605,26.083852
+wikivoyaget,place_name,sofia,1,1,0,44.4148017,26.1982331
+wikivoyaget,place_name,southeastern europe,1,1,0,,
+wikivoyaget,place_name,star taxi,1,1,0,44.4432653,26.0477551
+wikivoyaget,place_name,stb,1,1,0,44.4031838,26.0577833
+wikivoyaget,place_name,telekom,1,1,0,44.4293521,26.1048308
+wikivoyaget,place_name,thete,1,1,0,,
+wikivoyaget,place_name,titan,1,1,0,44.4259016,26.1626991
+wikivoyaget,place_name,turkey,1,1,0,44.4704371,26.0827345
+wikivoyaget,place_name,unirii mall,1,1,0,,
+wikivoyaget,place_name,unirii square,1,1,0,44.428006,26.1025098
+wikivoyaget,place_name,university,1,1,0,44.4349938,26.1002035
+wikivoyaget,place_name,university square,1,1,0,44.4349679,26.1008803
+wikivoyaget,place_name,universității,1,1,0,44.4349679,26.1008803
+wikivoyaget,place_name,vienna,1,1,0,44.3673632,26.1236252
+wikivoyaget,place_name,vodafone,1,1,0,44.4171046,26.0357884
+wikivoyaget,place_name,western and south-western europe,1,1,0,,
